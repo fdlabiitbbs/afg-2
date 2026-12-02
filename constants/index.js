@@ -1410,15 +1410,7 @@ export const StudentNames = [
     name: "Rituraj Patel",
     degree: "Dual Degree",
     description:
-      "Rituraj Patel is currently working on CFD for a coaxial synthetic jet as part of his Master's thesis. He has also researched the potential of speaker-based synthetic jets for flow control and their application in enhancing heat transfer.",
-    image: RiturajPatel,
-  },
-    {
-    id: 12,
-    name: "Rituraj Patel",
-    degree: "Dual Degree",
-    description:
-      "Rituraj Patel is currently working on CFD for a coaxial synthetic jet as part of his Master's thesis. He has also researched the potential of speaker-based synthetic jets for flow control and their application in enhancing heat transfer.",
+      "Mr. Rituraj Patel is currently working on CFD for a coaxial synthetic jet as part of his Master's thesis. He has also researched the potential of speaker-based synthetic jets for flow control and their application in enhancing heat transfer.",
     image: RiturajPatel,
   },
   {
