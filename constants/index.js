@@ -20,6 +20,7 @@ import NileshSamal from "../assets/Nilesh.jpeg";
 import FarukPinjari from "../assets/Faruk Pinjari.jpeg";
 import RiturajPatel from "../assets/RiturajPatel.jpeg";
 import AshwinRavikumar from "../assets/AshwinRavikumar.jpeg";
+import AnshumanAgrawal from "../assets/AnshumanAgrawal.jpeg";
 import CoAxialJets from "../assets/CoAxialJets.png";
 import FocusJets from "../assets/FocusJets.png";
 import OptoMechSys from "../assets/OptoMechSys.png";
@@ -1426,8 +1427,8 @@ export const StudentNames = [
     id: 10,
     name: "Anshuman Agrawal",
     degree: "Dual Degree",
-    description: " ",
-    image: BlankHumanTemp,
+    description: "Mr. Anshuman currently works on flow induced vibrations, explores methods to harvest energy through non-linear coupling to these systems. The Mtech thesis involves harvesting energy through piezoelectric coupling.  ",
+    image: AnshumanAgrawal,
   },
   {
     id: 11,
@@ -1453,7 +1454,7 @@ export const AlumniNames = [
     degree: "Ph.D.",
     description: "Dr. Samarendra Panda, recently defended his thesis on novel coaxial synthetic jet. He developed a novel coaxial synthetic jet (CSJ) actuator having independent actuation facility is developed. The flow field is analysed in a quiescent environment numerically and experimentally with hot-wire anemometry. He has one patent application along with five international journals. At present he is a Post Doc fellow at IIT Bombay.",
     //image: SamarendraPanda,
-    currentPosition: " ",
+    currentPosition: "Senior CFD Engineer at TCS-GM.",
   },
     {
     id: 2,
@@ -1461,7 +1462,7 @@ export const AlumniNames = [
     degree: "Ph.D.",
     description: "Mr. Jangyadatta Pasa has recently submitted his thesis on “Investigations on Steering and Focusing of Jet from Synthetic Jet Array” He proposed and demonstrated a new focusing phenomenon with synthetic jet array and analyzed the flow field numerically. He also characterized the jet using hotwire anemometer and Infrared thermography.",
     //image: JangyadattaPasa,
-    currentPosition: " ",
+    currentPosition: "Post Doc. at Harbin Institute of Technology, Shenzhen, China.",
   },
   {
     id: 3,
@@ -1469,7 +1470,7 @@ export const AlumniNames = [
     degree: "Ph.D.",
     description: "Mr. Rakesh N is working on the design and development of hybrid heat sink by combining the active and passive cooling systems for thermal management of electronic devices. His research work is mainly focused on integrating Synthetic jet into the phase change material based heat sink to make it compact, effective and efficient.",
     //image: RakeshNandan,
-    currentPosition: " ",
+    currentPosition: "Scientist at Aeronautical Development Agency.",
   },
   {
     id: 4,
@@ -1485,31 +1486,95 @@ export const AlumniNames = [
     degree: "M. Tech",
     description: "Mr. Pranav P P area of research is hydrodynamic instability. He is developing an experimental facility to quantify these instabilities and use them effectively for various engineering application.",
     //image: PranavPP,
-    currentPosition: " ",
+    currentPosition: "Deputy Manager at VE Commercial Vehicles Ltd.",
   },
   {
     id: 6,
-    name: "Vardhan Mittal",
-    degree: "Dual Degree",
-    description: "Mr. Vardhan M is working on synthetic jet-based flow control devices for boundary layer transition control and flow separation mitigation to improve aerodynamics performance of airfoils.",
-    //image: VardhanMittal,
-    currentPosition: "PhD at Purdue University",
+    name: "Atharva Anandarao",
+    degree: "M. Tech",
+    description: " ",
+    //image: ,
+    currentPosition: "Mechanical Engineer at Dar.",
   },
   {
     id: 7,
-    name: "Kondareddy Mourya",
-    degree: "Dual Degree",
-    description: "Mr. Konareddy M is exploring the possibility of thin foil flexible structures for flow control and thermal management using numerical and experimental tools.",
-    //image: KondareddyMourya,
+    name: "Suvendu Shekhar Behera",
+    degree: "M. Tech",
+    description: " ",
+    //image: ,
     currentPosition: " ",
   },
   {
     id: 8,
+    name: "Waqar Mansoor",
+    degree: "M. Tech",
+    description: " ",
+    //image: ,
+    currentPosition: " ",
+  },
+  {
+    id: 9,
+    name: "Vardhan Mittal",
+    degree: "Dual Degree",
+    description: "Mr. Vardhan M is working on synthetic jet-based flow control devices for boundary layer transition control and flow separation mitigation to improve aerodynamics performance of airfoils.",
+    //image: VardhanMittal,
+    currentPosition: "PhD at Purdue University, Indiana, USA.",
+  },
+  {
+    id: 10,
+    name: "Kondareddy Mourya",
+    degree: "Dual Degree",
+    description: "Mr. Konareddy M is exploring the possibility of thin foil flexible structures for flow control and thermal management using numerical and experimental tools.",
+    //image: KondareddyMourya,
+    currentPosition: " Technical Product Support at Applied Materials.",
+  },
+  {
+    id: 11,
+    name: "Hrushikesh Joshi",
+    degree: "Dual Degree",
+    description: " ",
+    //image: ,
+    currentPosition: " Associate Engineer at Caterpillar",
+  },
+  {
+    id: 12,
+    name: "Pranay Prabha Badavelu",
+    degree: "B.Tech.",
+    description: " Mr. Pranay researched on Faraday Superwalkers - millimeter-sized liquid droplets that bounce and propel themselves at high speeds across a vibrating fluid bath.",
+    //image: ,
+    currentPosition: "PhD at IISc Bangalore.",
+  },
+  {
+    id: 13,
+    name: "Varun Jagannath",
+    degree: "B.Tech.",
+    description: " ",
+    //image: ,
+    currentPosition: "PhD at University of Michigan, Ann Arbor, USA.",
+  },
+  {
+    id: 14,
     name: "Nilesh Samal",
     degree: "B.Tech.",
     description: "Mr. Nilesh Samal is working on a novel compact design of synthetic jet actuator (Oscillating orifice synthetic jet) for enhanced thermal management applications in compact environments using experimental tools.",
     //image: NileshSamal,
-    currentPosition: " ",
+    currentPosition: "PhD at IISc Bangalore.",
+  },
+  {
+    id: 15,
+    name: "Dhruv Kuvar",
+    degree: "B.Tech.",
+    description: "",
+    //image: Dhruv,
+    currentPosition: "Management Trainee  at BPCL.",
+  },
+  {
+    id: 16,
+    name: "Dr. Pradyumna Kumar Sahoo",
+    degree: "Post Doctorate",
+    description: "",
+    //image: ,
+    currentPosition: "Post Doc. at Budapest University of Tecnology ad Econoomics, Budapest, Hungary",
   },
 ];
 
