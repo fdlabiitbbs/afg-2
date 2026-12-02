@@ -18,6 +18,7 @@ import Srikanth from "../assets/Srikanth.jpg";
 import NileshSamal from "../assets/Nilesh.jpeg";
 import FarukPinjari from "../assets/Faruk Pinjari.jpeg";
 import RiturajPatel from "../assets/RiturajPatel.jpeg";
+import AshwinRavikumar from "../assets/AshwinRavikumar.jpeg";
 import CoAxialJets from "../assets/CoAxialJets.png";
 import FocusJets from "../assets/FocusJets.png";
 import OptoMechSys from "../assets/OptoMechSys.png";
@@ -1451,7 +1452,7 @@ export const StudentNames = [
     degree: "Dual Degree",
     description:
       "Mr. Ashwin",
-    image: RiturajPatel,
+    image: AshwinRavikumar,
   },
 ];
 
