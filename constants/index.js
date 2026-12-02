@@ -5,6 +5,7 @@ import patent4 from "../assets/patent4.png";
 import patent5 from "../assets/patent5.jpg";
 import patent6 from "../assets/patent6.jpg";
 import patent7 from "../assets/patent7.jpg";
+import BlankHumanTemp from "../assets/BlankHumanTemp.jpg";
 import SamarendraPanda from "../assets/SamarendraPanda.jpg";
 import VardhanMittal from "../assets/VardhanMittal.jpg";
 import SidharthaSankar from "../assets/SidharthaSankar.jpg";
@@ -1362,98 +1363,87 @@ export const StudentNames = [
     id: 1,
     name: "Sidhartha Sankar Samantaray",
     degree: "Ph.D.",
-    description:
-      "Mr. Sidharth S S is trying to understand dynamics of a pulsating coaxial jet with emphasis on impingement application. He is using Hotwire anemometer, Particle image velocimetry and Infrared thermography to obtain flow field and temperature information to understand the physics of this configuration.",
+    description: "Mr. Sidharth S S is trying to understand dynamics of a pulsating coaxial jet with emphasis on impingement application. He is using Hotwire anemometer, Particle image velocimetry and Infrared thermography to obtain flow field and temperature information to understand the physics of this configuration.",
     image: SidharthaSankar,
   },
   {
     id: 2,
-    name: "Jangyadatta Pasa",
+    name: "Nitish Kumar",
     degree: "Ph.D.",
-    description:
-      "Mr. Jangyadatta Pasa has recently submitted his thesis on “Investigations on Steering and Focusing of Jet from Synthetic Jet Array” He proposed and demonstrated a new focusing phenomenon with synthetic jet array and analyzed the flow field numerically. He also characterized the jet using hotwire anemometer and Infrared thermography.",
-    image: JangyadattaPasa,
+    description: "Mr. Nitish is working on compact and efficient active flow control devices for thermal management and aerodynamics flow control.",
+    image: NitishKumar,
   },
   {
     id: 3,
-    name: "Rakesh Nandan",
-    degree: "Ph.D.",
-    description:
-      "Mr. Rakesh N is working on the design and development of hybrid heat sink by combining the active and passive cooling systems for thermal management of electronic devices. His research work is mainly focused on integrating Synthetic jet into the phase change material based heat sink to make it compact, effective and efficient.",
-    image: RakeshNandan,
-  },
-  {
-    id: 4,
-    name: "Nitish Kumar",
-    degree: "Ph.D.",
-    description:
-      "Mr. Nitish is working on compact and efficient active flow control devices for thermal management and aerodynamics flow control.",
-    image: NitishKumar,
-  },
-    {
-    id: 5,
     name: "Manapalli Srikanth",
     degree: "Ph.D.",
-    description:
-      "Mr Srikanth's research investigates the physics of pulsed coaxial jets and their unsteady flow structures. He analyzes jet interaction, vortex dynamics, and mixing enhancement under pulsed operation. These insights support application in combustion.",
+    description: "Mr Srikanth's research investigates the physics of pulsed coaxial jets and their unsteady flow structures. He analyzes jet interaction, vortex dynamics, and mixing enhancement under pulsed operation. These insights support application in combustion.",
     image: Srikanth,
   },
   {
-    id: 6,
+    id: 4,
     name: "Faruk Pinjari",
     degree: "Ph.D.",
-    description:
-      "Faruk Pinjari is a Ph.D. scholar at IIT Bhubaneswar under the AICTE Quality Improvement Programme (QIP) scheme. He previously worked as a Deputy Manager at ACC Limited, where he contributed to Waste Heat Recovery System (WHRS) projects for nearly 2.8 years, and is currently serving as a Senior Lecturer in Mechanical Engineering at Government Polytechnic, Ratnagiri, under the Directorate of Technical Education (DTE), Mumbai. His current research focuses on the design and development of compact modified Synthetic Jet Actuators (SJAs) for heat transfer enhancement, with applications in electronics cooling through experimental investigations.",
+    description: "Faruk Pinjari is a Ph.D. scholar at IIT Bhubaneswar under the AICTE Quality Improvement Programme (QIP) scheme. He previously worked as a Deputy Manager at ACC Limited, where he contributed to Waste Heat Recovery System (WHRS) projects for nearly 2.8 years, and is currently serving as a Senior Lecturer in Mechanical Engineering at Government Polytechnic, Ratnagiri, under the Directorate of Technical Education (DTE), Mumbai. His current research focuses on the design and development of compact modified Synthetic Jet Actuators (SJAs) for heat transfer enhancement, with applications in electronics cooling through experimental investigations.",
     image: FarukPinjari,
   },
   {
-    id: 7,
+    id: 5,
     name: "Rituraj Patel",
     degree: "Dual Degree",
-    description:
-      "Rituraj Patel is currently working on CFD for a coaxial synthetic jet as part of his Master's thesis. He has also researched the potential of speaker-based synthetic jets for flow control and their application in enhancing heat transfer.",
+    description: "Rituraj Patel is currently working on CFD for a coaxial synthetic jet as part of his Master's thesis. He has also researched the potential of speaker-based synthetic jets for flow control and their application in enhancing heat transfer.",
     image: RiturajPatel,
   },
   {
+    id: 6,
+    name: "Ashwin Ravikumar",
+    degree: "Dual Degree",
+    description: "Mr. Ashwin is working on the galloping dynamics of bubbles, exploring their motion and behaviour through hands-on experiments and mathematical modelling",
+    image: AshwinRavikumar,
+  },
+  {
+    id: 7,
+    name: "Md. Rayan Siddiqui",
+    degree: "Dual Degree",
+    description: " ",
+    image: BlankHumanTemp,
+  },
+  {
     id: 8,
-    name: "Chandan Sethi",
-    degree: "M. Tech",
-    description:
-      "Mr. Chandan S is exploring the potential of coaxial synthetic jets for thermal management of electronics using experimental tools like hotwire anemometer and infrared thermography.",
-    image: ChandanSethi,
+    name: "Krishnendu Bandhopadhyay",
+    degree: "Dual Degree",
+    description: " ",
+    image: BlankHumanTemp,
   },
   {
     id: 9,
-    name: "Pranav P P",
-    degree: "M. Tech",
-    description:
-      "Mr. Pranav P P area of research is hydrodynamic instability. He is developing an experimental facility to quantify these instabilities and use them effectively for various engineering application.",
-    image: PranavPP,
+    name: "Vighnesh Patil",
+    degree: "Dual Degree",
+    description: " ",
+    image: BlankHumanTemp,
   },
   {
     id: 10,
-    name: "Vardhan Mittal",
-    degree: "B. Tech",
-    description:
-      "Mr. Vardhan M is working on synthetic jet-based flow control devices for boundary layer transition control and flow separation mitigation to improve aerodynamics performance of airfoils.",
-    image: VardhanMittal,
+    name: "Anshuman Agrawal",
+    degree: "Dual Degree",
+    description: " ",
+    image: BlankHumanTemp,
   },
   {
     id: 11,
-    name: "Kondareddy Mourya",
-    degree: "B.Tech",
-    description:
-      "Mr. Konareddy M is exploring the possibility of thin foil flexible structures for flow control and thermal management using numerical and experimental tools.",
-    image: KondareddyMourya,
+    name: "Sagar Ashish Dash",
+    degree: "M. Tech",
+    description: " ",
+    image: BlankHumanTemp,
   },
-    {
+  {
     id: 12,
-    name: "Ashwin Ravikumar",
-    degree: "Dual Degree",
-    description:
-      "Mr. Ashwin is",
-    image: AshwinRavikumar,
+    name: "Tolety Srikanth",
+    degree: "B. Tech",
+    description: " ",
+    image: BlankHumanTemp,
   },
+   
 ];
 
 export const AlumniNames = [
@@ -1461,16 +1451,56 @@ export const AlumniNames = [
     id: 1,
     name: "Samarendra Panda",
     degree: "Ph.D.",
-    description:
-      "Dr. Samarendra Panda, recently defended his thesis on novel coaxial synthetic jet. He developed a novel coaxial synthetic jet (CSJ) actuator having independent actuation facility is developed. The flow field is analysed in a quiescent environment numerically and experimentally with hot-wire anemometry. He has one patent application along with five international journals. At present he is a Post Doc fellow at IIT Bombay.",
+    description: "Dr. Samarendra Panda, recently defended his thesis on novel coaxial synthetic jet. He developed a novel coaxial synthetic jet (CSJ) actuator having independent actuation facility is developed. The flow field is analysed in a quiescent environment numerically and experimentally with hot-wire anemometry. He has one patent application along with five international journals. At present he is a Post Doc fellow at IIT Bombay.",
     image: SamarendraPanda,
   },
-  {
+    {
     id: 2,
+    name: "Jangyadatta Pasa",
+    degree: "Ph.D.",
+    description: "Mr. Jangyadatta Pasa has recently submitted his thesis on “Investigations on Steering and Focusing of Jet from Synthetic Jet Array” He proposed and demonstrated a new focusing phenomenon with synthetic jet array and analyzed the flow field numerically. He also characterized the jet using hotwire anemometer and Infrared thermography.",
+    image: JangyadattaPasa,
+  },
+  {
+    id: 3,
+    name: "Rakesh Nandan",
+    degree: "Ph.D.",
+    description: "Mr. Rakesh N is working on the design and development of hybrid heat sink by combining the active and passive cooling systems for thermal management of electronic devices. His research work is mainly focused on integrating Synthetic jet into the phase change material based heat sink to make it compact, effective and efficient.",
+    image: RakeshNandan,
+  },
+  {
+    id: 4,
+    name: "Chandan Sethi",
+    degree: "M. Tech",
+    description: "Mr. Chandan S is exploring the potential of coaxial synthetic jets for thermal management of electronics using experimental tools like hotwire anemometer and infrared thermography.",
+    image: ChandanSethi,
+  },
+  {
+    id: 5,
+    name: "Pranav P P",
+    degree: "M. Tech",
+    description: "Mr. Pranav P P area of research is hydrodynamic instability. He is developing an experimental facility to quantify these instabilities and use them effectively for various engineering application.",
+    image: PranavPP,
+  },
+  {
+    id: 6,
+    name: "Vardhan Mittal",
+    degree: "Dual Degree",
+    description: "Mr. Vardhan M is working on synthetic jet-based flow control devices for boundary layer transition control and flow separation mitigation to improve aerodynamics performance of airfoils.",
+    image: VardhanMittal,
+  },
+  {
+    id: 7,
+    name: "Kondareddy Mourya",
+    degree: "Dual Degree",
+    description: "Mr. Konareddy M is exploring the possibility of thin foil flexible structures for flow control and thermal management using numerical and experimental tools.",
+    image: KondareddyMourya,
+  },
+  {
+    id: 8,
     name: "Nilesh Samal",
     degree: "B.Tech.",
-    description:
-      "Mr. Nilesh Samal is working on a novel compact design of synthetic jet actuator (Oscillating orifice synthetic jet) for enhanced thermal management applications in compact environments using experimental tools.",
+    description: "Mr. Nilesh Samal is working on a novel compact design of synthetic jet actuator (Oscillating orifice synthetic jet) for enhanced thermal management applications in compact environments using experimental tools.",
     image: NileshSamal,
   },
 ];
