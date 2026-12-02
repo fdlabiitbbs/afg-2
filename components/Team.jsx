@@ -1,3 +1,4 @@
+// --------------------------------------- OLD People Page ----------------------------------------
 // "use client";
 // import Image from "next/image";
 // import { StudentNames } from "@/constants";
@@ -47,19 +48,21 @@
 
 // export default Team;
 
+
+// --------------------------------------- NEW People Page ----------------------------------------
 "use client";
 
 import { useState } from "react";
 import Image from "next/image";
 import { StudentNames, AlumniNames } from "@/constants";
 
-const categories = ["B.Tech", "M.Tech", "Ph.D.", "Dual Degree","Postdoctoral Researchers"];
+const categories = ["Postdoctoral Researchers", "Ph.D.", "Dual Degree", "M.Tech", "B.Tech"];
 
 const getCategory = (degree) => {
   const d = degree.toLowerCase().trim();
   if (d === "dual degree") return "Dual Degree";
   if (d.includes("ph.d") || d.includes("phd")) return "Ph.D.";
-   if (d.includes("Post Doctorate")) return "Postdoctoral Researchers";
+  if (d.includes("post doctorate")) return "Postdoctoral Researchers";
   if (d.includes("m.tech") || d.includes("mtech")) return "M.Tech";
   if (d.includes("b.tech") || d.includes("btech")) return "B.Tech";
   return null;
