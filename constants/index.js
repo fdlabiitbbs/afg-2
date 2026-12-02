@@ -1370,7 +1370,7 @@ export const StudentNames = [
   {
     id: 2,
     name: "Nitish Kumar",
-    degree: "Ph.D.",
+    degree: "Ph.D",
     description: "Mr. Nitish is working on compact and efficient active flow control devices for thermal management and aerodynamics flow control.",
     image: NitishKumar,
   },
@@ -1433,14 +1433,14 @@ export const StudentNames = [
   {
     id: 11,
     name: "Sagar Ashish Dash",
-    degree: "M. Tech",
+    degree: "M.Tech",
     description: " ",
     image: BlankHumanTemp,
   },
   {
     id: 12,
     name: "Tolety Srikanth",
-    degree: "B. Tech",
+    degree: "B.Tech",
     description: " ",
     image: BlankHumanTemp,
   },
@@ -1475,7 +1475,7 @@ export const AlumniNames = [
   {
     id: 4,
     name: "Chandan Sethi",
-    degree: "M. Tech",
+    degree: "M.Tech",
     description: "Mr. Chandan S is exploring the potential of coaxial synthetic jets for thermal management of electronics using experimental tools like hotwire anemometer and infrared thermography.",
     //image: ChandanSethi,
     currentPosition: " ",
@@ -1483,7 +1483,7 @@ export const AlumniNames = [
   {
     id: 5,
     name: "Pranav P P",
-    degree: "M. Tech",
+    degree: "M.Tech",
     description: "Mr. Pranav P P area of research is hydrodynamic instability. He is developing an experimental facility to quantify these instabilities and use them effectively for various engineering application.",
     //image: PranavPP,
     currentPosition: "Deputy Manager at VE Commercial Vehicles Ltd.",
@@ -1491,7 +1491,7 @@ export const AlumniNames = [
   {
     id: 6,
     name: "Atharva Anandarao",
-    degree: "M. Tech",
+    degree: "M.Tech",
     description: " ",
     //image: ,
     currentPosition: "Mechanical Engineer at Dar.",
@@ -1499,7 +1499,7 @@ export const AlumniNames = [
   {
     id: 7,
     name: "Suvendu Shekhar Behera",
-    degree: "M. Tech",
+    degree: "M.Tech",
     description: " ",
     //image: ,
     currentPosition: " ",
@@ -1507,7 +1507,7 @@ export const AlumniNames = [
   {
     id: 8,
     name: "Waqar Mansoor",
-    degree: "M. Tech",
+    degree: "M.Tech",
     description: " ",
     //image: ,
     currentPosition: " ",
@@ -1539,7 +1539,7 @@ export const AlumniNames = [
   {
     id: 12,
     name: "Pranay Prabha Badavelu",
-    degree: "B.Tech.",
+    degree: "B.Tech",
     description: " Mr. Pranay researched on Faraday Superwalkers - millimeter-sized liquid droplets that bounce and propel themselves at high speeds across a vibrating fluid bath.",
     //image: ,
     currentPosition: "PhD at IISc Bangalore.",
@@ -1547,7 +1547,7 @@ export const AlumniNames = [
   {
     id: 13,
     name: "Varun Jagannath",
-    degree: "B.Tech.",
+    degree: "B.Tech",
     description: " ",
     //image: ,
     currentPosition: "PhD at University of Michigan, Ann Arbor, USA.",
@@ -1555,7 +1555,7 @@ export const AlumniNames = [
   {
     id: 14,
     name: "Nilesh Samal",
-    degree: "B.Tech.",
+    degree: "B.Tech",
     description: "Mr. Nilesh Samal is working on a novel compact design of synthetic jet actuator (Oscillating orifice synthetic jet) for enhanced thermal management applications in compact environments using experimental tools.",
     //image: NileshSamal,
     currentPosition: "PhD at IISc Bangalore.",
@@ -1563,7 +1563,7 @@ export const AlumniNames = [
   {
     id: 15,
     name: "Dhruv Kuvar",
-    degree: "B.Tech.",
+    degree: "B.Tech",
     description: "",
     //image: Dhruv,
     currentPosition: "Management Trainee  at BPCL.",
