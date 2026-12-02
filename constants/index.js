@@ -1141,8 +1141,7 @@ export const Journals = [
   {
     ID: 66,
     Authors: ["Rituraj Patel", <b>Venugopal A</b>], 
-    Title:
-      "Impingement heat transfer performance of a square turbulent jet modified by slotted orifice synthetic jets",
+    Title: "Impingement heat transfer performance of a square turbulent jet modified by slotted orifice synthetic jets",
     Journal: "International Journal of Thermal Sciences",
     Volume_Issue_Year_Pages: ["2026","232","111376"],
     DOI: "10.1016/j.ijthermalsci.2026.111376",
@@ -1154,29 +1153,25 @@ export const Journals = [
 export const sponsoredProjects = [
   {
     id: 1,
-    Project_Name:
-      "Design and Development of Steering and Focusing Synthetic Jet Array",
+    Project_Name: "Design and Development of Steering and Focusing Synthetic Jet Array",
     Funding_Agency: "CRG, DST",
     Funding_Amount: "INR 43.2 lakhs",
   },
   {
     id: 2,
-    Project_Name:
-      "Indigenous Development of a novel low-cost Solar PV panel self-cleaning device",
+    Project_Name: "Indigenous Development of a novel low-cost Solar PV panel self-cleaning device",
     Funding_Agency: "DST (Department of Science and Technology)",
     Funding_Amount: "INR 42.5 lakhs",
   },
   {
     id: 3,
-    Project_Name:
-      "Fiber Reinforced cotton & polyester photonics fabrics with thermal comfort and illumination functionality",
+    Project_Name: "Fiber Reinforced cotton & polyester photonics fabrics with thermal comfort and illumination functionality",
     Funding_Agency: "Ministry of Textile",
     Funding_Amount: "INR 72 lakhs",
   },
   {
     id: 4,
-    Project_Name:
-      "Indigenous Development of Controlled Interferometry Based High Temperature Industrial Flow Measurement device",
+    Project_Name: "Indigenous Development of Controlled Interferometry Based High Temperature Industrial Flow Measurement device",
     Funding_Agency: "Device Development Program, DST",
     Funding_Amount: "INR 79 lakhs",
   },
@@ -1188,8 +1183,7 @@ export const sponsoredProjects = [
   },
   {
     id: 6,
-    Project_Name:
-      "Design and Development of Hybrid 'PCM-Synthetic Jet' based Heat Sink for Electronic Cooling",
+    Project_Name: "Design and Development of Hybrid 'PCM-Synthetic Jet' based Heat Sink for Electronic Cooling",
     Funding_Agency: "DST",
     Funding_Amount: "INR 38 lakhs",
     Status: "Completed",
@@ -1220,8 +1214,7 @@ export const sponsoredProjects = [
 export const consultancyProjects = [
   {
     id: 1,
-    Project_Name:
-      "Fitness Monitoring System and Pro diagnostics of LURO BURNER – Paradeep Phosphate Limited",
+    Project_Name: "Fitness Monitoring System and Pro diagnostics of LURO BURNER – Paradeep Phosphate Limited",
     Funding_Agency: "Paradeep Phosphate Limited",
     Funding_Amount: "INR 14.2 lakhs",
   },
@@ -1258,18 +1251,15 @@ export const consultancyProjects = [
 export const Education = [
   {
     id: 1,
-    degree:
-      "Ph.D., Thermal & Fluids, Indian Institute of Technology Bombay, India (2014)",
+    degree: "Ph.D., Thermal & Fluids, Indian Institute of Technology Bombay, India (2014)",
   },
   {
     id: 2,
-    degree:
-      "M.Tech, Energy Science, Indian Institute of Technology Bombay, India (2008)",
+    degree: "M.Tech, Energy Science, Indian Institute of Technology Bombay, India (2008)",
   },
   {
     id: 3,
-    degree:
-      "B.E, Mechanical, National Institute of Technology Raipur, India (2006)",
+    degree: "B.E, Mechanical, National Institute of Technology Raipur, India (2006)",
   },
 ];
 
@@ -1280,8 +1270,7 @@ export const Awards = [
   },
   {
     id: 2,
-    award:
-      "Directors Commendation for Outstanding Research 2020-21 IIT Bhubaneswar",
+    award: "Directors Commendation for Outstanding Research 2020-21 IIT Bhubaneswar",
   },
   {
     id: 3,
@@ -1293,8 +1282,7 @@ export const Awards = [
   },
   {
     id: 5,
-    award:
-      "Distinguished Teaching Award Overall Best Performance 2018-19, IIT Bhubaneswar",
+    award: "Distinguished Teaching Award Overall Best Performance 2018-19, IIT Bhubaneswar",
   },
   {
     id: 6,
@@ -1302,7 +1290,7 @@ export const Awards = [
   },
   {
     id: 7,
-    award: "IIT Bombay Excellence in Thesis Work Award -2015",
+    award: "IIT Bombay Excellence in Thesis Work Award - 2015",
   },
   {
     id: 8,
@@ -1310,18 +1298,15 @@ export const Awards = [
   },
   {
     id: 9,
-    award:
-      "Department of Science and Technology & CSIR India, Travel Grant (2013)",
+    award: "Department of Science and Technology & CSIR India, Travel Grant (2013)",
   },
   {
     id: 10,
-    award:
-      "Forbes Marshall Fellowship 2006-2008, IIT Bombay (Postgraduate Studies)",
+    award: "Forbes Marshall Fellowship 2006-2008, IIT Bombay (Postgraduate Studies)",
   },
   {
     id: 11,
-    award:
-      "Merit-Based Scholarship from S.E.C. Railway, India (2003, 2004 & 2005) for graduate Studies",
+    award: "Merit-Based Scholarship from S.E.C. Railway, India (2003, 2004 & 2005) for graduate Studies",
   },
 ];
 
@@ -1330,7 +1315,7 @@ export const StudentNames = [
     id: 1,
     name: "Sidhartha Sankar Samantaray",
     degree: "Ph.D.",
-    description: "Mr. Sidharth S S is trying to understand dynamics of a pulsating coaxial jet with emphasis on impingement application. He is using Hotwire anemometer, Particle image velocimetry and Infrared thermography to obtain flow field and temperature information to understand the physics of this configuration.",
+    description: "Mr. Sidharth is trying to understand dynamics of a pulsating coaxial jet with emphasis on impingement application. He is using Hotwire anemometer, Particle image velocimetry and Infrared thermography to obtain flow field and temperature information to understand the physics of this configuration.",
     image: SidharthaSankar,
   },
   {
@@ -1490,7 +1475,7 @@ export const AlumniNames = [
     id: 10,
     name: "Kondareddy Mourya",
     degree: "Dual Degree",
-    description: "Mr. Konareddy M is exploring the possibility of thin foil flexible structures for flow control and thermal management using numerical and experimental tools.",
+    description: "Mr. Kondareddy M is exploring the possibility of thin foil flexible structures for flow control and thermal management using numerical and experimental tools.",
     //image: KondareddyMourya,
     currentPosition: " Technical Product Support at Applied Materials.",
   },
