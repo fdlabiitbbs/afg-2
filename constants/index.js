@@ -1451,7 +1451,7 @@ export const StudentNames = [
     name: "Ashwin Ravikumar",
     degree: "Dual Degree",
     description:
-      "Mr. Ashwin",
+      "Mr. Ashwin is",
     image: AshwinRavikumar,
   },
 ];
