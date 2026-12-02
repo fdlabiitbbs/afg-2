@@ -270,7 +270,7 @@ function Navtwo() {
   const dropdownClass = "block rounded-md px-4 py-2 text-base text-gray-200 transition-colors duration-200 hover:bg-slate-600 hover:text-cyan-300";
 
   return (
-    <nav className="sticky top-0 z-50 w-full border-b border-slate-800 bg-black shadow-lg">
+    <nav className="w-full bg-black"> 
       <div className="mx-auto flex w-full items-center justify-between px-4 lg:px-6">
         
         {/* LOGO */}
