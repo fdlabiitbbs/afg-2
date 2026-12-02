@@ -75,7 +75,7 @@ const Team = () => {
 
   return (
     <section className="container mx-auto px-2 py-8">
-      <h1 className="text-4xl font-bold text-center mb-8">Our People</h1>
+      <h1 className="text-4xl font-bold text-center mb-8">Our Team</h1>
 
       {/* Main Tabs */}
       <div className="flex justify-center border-b mb-8">

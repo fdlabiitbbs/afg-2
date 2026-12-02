@@ -1574,32 +1574,32 @@ export const CorousalImages = [
 export const NewsFeed = [
   {
     id: 6,
-    title:
-      "Congratulations to Nandish P, on publishing his work in the Applied Thermal Engineering Journal.",
-  },
-  {
-    id: 1,
-    title:
-      "Dr. Venugopal Arumuru delivered a keynote lecture at the International Conference on Fluid and Thermal Engineering (ICFTE 2026) hosted by BITS Pilani.",
-  },
-  {
-    id: 2,
-    title:
-      "Dr. Venugopal Arumuru attended FLOMEKO 2026 and the TC-9 Meeting held in Nara, Japan, engaging with the global flow measurement community.",
-  },
-  {
-    id: 3,
-    title:
-      "Congratulations to Dr. Rakesh N on successfully defending his Ph.D. thesis and joining the Defence Research and Development Organisation (DRDO).",
-  },
-  {
-    id: 4,
-    title:
-      "Congratulations to Dhruv K, on publishing his research in NPJ Thermal Science and Engineering, a Nature Portfolio journal.",
+    title: "Congratulations to Nandish P, on publishing his work in the Applied Thermal Engineering Journal.",
+    category: "Publication",
   },
   {
     id: 5,
-    title:
-      "Congratulations to Nilesh S, on publishing his B.Tech. project work in the prestigious journal Energy Conversion and Management.",
+    title: "Dr. Venugopal Arumuru delivered a keynote lecture at the International Conference on Fluid and Thermal Engineering (ICFTE 2026) hosted by BITS Pilani.",
+    category: "Conference",
+  },
+  {
+    id: 4,
+    title: "Dr. Venugopal Arumuru attended FLOMEKO 2026 and the TC-9 Meeting held in Nara, Japan, engaging with the global flow measurement community.",
+    category: "Conference",
+  },
+  {
+    id: 3,
+    title: "Congratulations to Dr. Rakesh N on successfully defending his Ph.D. thesis and joining the Defence Research and Development Organisation (DRDO).",
+    category: "Achievement",
+  },
+  {
+    id: 2,
+    title: "Congratulations to Dhruv K, on publishing his research in NPJ Thermal Science and Engineering, a Nature Portfolio journal.",
+    category: "Publication",
+  },
+  {
+    id: 1,
+    title: "Congratulations to Nilesh S, on publishing his B.Tech. project work in the prestigious journal Energy Conversion and Management.",
+    category: "Publication",
   },
 ];
