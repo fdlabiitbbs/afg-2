@@ -24,6 +24,7 @@ import AnshumanAgrawal from "../assets/AnshumanAgrawal.jpeg";
 import SagarDash from "../assets/SagarDash.jpeg";
 import ToletySrikanth from "../assets/ToletySrikanth.jpeg";
 import RayanSiddiqui from "../assets/RayanSiddiqui.jpeg";
+import VighneshPatil from "../assets/VighneshPatil.jpeg";
 
 import CoAxialJets from "../assets/CoAxialJets.png";
 import FocusJets from "../assets/FocusJets.png";
@@ -1379,8 +1380,8 @@ export const StudentNames = [
     id: 9,
     name: "Vighnesh Patil",
     degree: "Dual Degree",
-    description: "",
-    image: BlankHumanTemp,
+    description: "Vighnesh is working on flow induced vibrations, nonlinear dynamics and its applications in energy harvesting.",
+    image: VighneshPatil,
   },
   {
     id: 10,
