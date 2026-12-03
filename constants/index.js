@@ -21,6 +21,10 @@ import FarukPinjari from "../assets/Faruk Pinjari.jpeg";
 import RiturajPatel from "../assets/RiturajPatel.jpeg";
 import AshwinRavikumar from "../assets/AshwinRavikumar.jpeg";
 import AnshumanAgrawal from "../assets/AnshumanAgrawal.jpeg";
+import SagarDash from "../assets/SagarDash.jpeg";
+import ToletySrikanth from "../assets/ToletySrikanth.jpeg";
+import RayanSiddiqui from "../assets/RayanSiddiqui.jpeg";
+
 import CoAxialJets from "../assets/CoAxialJets.png";
 import FocusJets from "../assets/FocusJets.png";
 import OptoMechSys from "../assets/OptoMechSys.png";
@@ -1350,28 +1354,28 @@ export const StudentNames = [
     id: 6,
     name: "Ashwin Ravikumar",
     degree: "Dual Degree",
-    description: "Mr. Ashwin is working on the galloping dynamics of bubbles, exploring their motion and behaviour through hands-on experiments and mathematical modelling",
+    description: "Ashwin is investigating the symmetry-breaking instability and self-propulsion of bubbles (galloping) under vertical vibrations, with a focus on resonant shape oscillation experiments.",
     image: AshwinRavikumar,
   },
   {
     id: 7,
     name: "Md. Rayan Siddiqui",
     degree: "Dual Degree",
-    description: " ",
-    image: BlankHumanTemp,
+    description: "Rayan is currently working on Aerodynamic flow modification of an airfoil using Synthetic Jet. He has also worked on the same for square bluff bodies.",
+    image: RayanSiddiqui,
   },
   {
     id: 8,
     name: "Krishnendu Bandhopadhyay",
     degree: "Dual Degree",
-    description: " ",
+    description: "",
     image: BlankHumanTemp,
   },
   {
     id: 9,
     name: "Vighnesh Patil",
     degree: "Dual Degree",
-    description: " ",
+    description: "",
     image: BlankHumanTemp,
   },
   {
@@ -1385,15 +1389,15 @@ export const StudentNames = [
     id: 11,
     name: "Sagar Ashis Dash",
     degree: "M.Tech",
-    description: " ",
-    image: BlankHumanTemp,
+    description: "Sagar is engaged in research on sweeping jet actuators, focusing on experimental characterization and computational simulations to investigate their effectiveness in heat transfer augmentation, thermal management, and aerodynamic flow control across engineering applications.",
+    image: SagarDash,
   },
   {
     id: 12,
     name: "Tolety Srikanth",
     degree: "B.Tech",
-    description: " ",
-    image: BlankHumanTemp,
+    description: "Srikanth is working on develpment of horizontal axis  wind turbine leveraging longitudinal vortices",
+    image: ToletySrikanth,
   },
    
 ];

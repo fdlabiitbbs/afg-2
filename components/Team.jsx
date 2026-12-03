@@ -216,8 +216,7 @@ const Team = () => {
                     {/* Expandable Description */}
                     {isExpanded && (
                       <div className="mt-5 pt-4 border-t border-gray-300">
-                        <p className="text-gray-700 leading-relaxed whitespace-pre-line">{person.description || "Description not available."}</p>
-
+                        <p className="text-gray-700 leading-relaxed whitespace-pre-line">{person.description || "Details Coming Soon."}</p>
                         {activeTab === "Alumni" && (
                           <p className="mt-4 text-gray-700">
                             <span className="font-semibold text-blue-700">Current Position: </span>
