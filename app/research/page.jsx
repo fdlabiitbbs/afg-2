@@ -49,8 +49,30 @@
 
 "use client";
 
+import { useState } from "react";
 import { ResearchContent } from "@/constants";
 import Image from "next/image";
+
+const ResearchCard = ({ research, index }: { research: any; index: number }) => {
+  const [expanded, setExpanded] = useState(false);
+
+  return (
+    <section className={`flex flex-col items-stretch overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition-shadow hover:shadow-md md:flex-row ${index % 2 !== 0 ? "md:flex-row-reverse" : ""}`}>
+      <div className="relative min-h-[280px] w-full md:min-h-[320px] md:w-1/2">
+        <Image src={research.image} alt={research.title} fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
+      </div>
+      <div className="flex w-full flex-col justify-center p-6 md:w-1/2 md:p-8">
+        <h2 className="mb-4 text-2xl font-semibold text-slate-900">{research.title}</h2>
+        <div className={`space-y-2 overflow-hidden text-justify leading-relaxed text-slate-600 ${expanded ? "" : "max-h-[180px]"}`}>
+          {research.content.map((content: string, i: number) => <p key={i}>{content}</p>)}
+        </div>
+        <button onClick={() => setExpanded(!expanded)} className="mt-3 w-fit text-sm font-semibold text-cyan-700 transition-colors hover:text-cyan-900">
+          {expanded ? "Show less ↑" : "Expand ↓"}
+        </button>
+      </div>
+    </section>
+  );
+};
 
 const page = () => {
   return (
@@ -58,25 +80,7 @@ const page = () => {
       <div className="container mx-auto px-5 py-12">
         <h1 className="mb-8 text-3xl font-bold text-slate-900 md:text-4xl">Research Areas</h1>
         <div className="space-y-8">
-          {ResearchContent.map((research, index) => (
-            <section key={research.id} className={`flex flex-col items-center overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition-shadow hover:shadow-md md:flex-row ${index % 2 !== 0 ? "md:flex-row-reverse" : ""}`}>
-              <div className="w-full md:w-1/2">
-                <Image src={research.image} alt={research.title} width={1000} height={1000} className="h-64 w-full object-contain bg-slate-50" />
-              </div>
-              <div className="flex h-64 w-full flex-col p-6 md:w-1/2 md:p-8">
-                <h2 className="mb-3 text-2xl font-semibold text-slate-900">{research.title}</h2>
-                <details className="group flex min-h-0 flex-1 flex-col">
-                  <div className="min-h-0 flex-1 overflow-hidden group-open:overflow-visible">
-                    {research.content.map((content, i) => <p key={i} className="mb-2 text-justify leading-relaxed text-slate-600">{content}</p>)}
-                  </div>
-                  <summary className="mt-2 w-fit cursor-pointer list-none text-sm font-semibold text-cyan-700 hover:text-cyan-900 [&::-webkit-details-marker]:hidden">
-                    <span className="group-open:hidden">Expand ↓</span>
-                    <span className="hidden group-open:inline">Show less ↑</span>
-                  </summary>
-                </details>
-              </div>
-            </section>
-          ))}
+          {ResearchContent.map((research, index) => <ResearchCard key={research.id} research={research} index={index} />)}
         </div>
       </div>
     </main>
