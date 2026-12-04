@@ -56,10 +56,16 @@
 // };
 
 // export default page;
-
 "use client";
 import React, { useState, useMemo } from "react";
 import { Journals } from "@/constants";
+
+const getText = (node) => {
+  if (typeof node === "string" || typeof node === "number") return String(node);
+  if (Array.isArray(node)) return node.map(getText).join(" ");
+  if (node?.props?.children) return getText(node.props.children);
+  return "";
+};
 
 const Page = () => {
   const [search, setSearch] = useState("");
@@ -98,7 +104,7 @@ const Page = () => {
           j.DOI,
           ...(j.Authors || []),
           ...(j.Volume_Issue_Year_Pages || []),
-        ].some((field) => String(field ?? "").toLowerCase().includes(q));
+        ].some((field) => getText(field).toLowerCase().includes(q));
       return matchesYear && matchesSearch;
     });
   }, [reversedJournals, search, year, isFiltered]);
