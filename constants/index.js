@@ -480,8 +480,7 @@ export const Journals = [
   {
     ID: 1,
     Authors: [<b>Venugopal A</b>, "Amit Agrawal", "S. V. Prabhu"],
-    Title:
-      "Influence of blockage and upstream disturbances on the performance of a vortex flowmeter with a trapezoidal bluff body",
+    Title: "Influence of blockage and upstream disturbances on the performance of a vortex flowmeter with a trapezoidal bluff body",
     Journal: "Measurement",
     Volume_Issue_Year_Pages: ["43", "4", "2010", "603-616"],
     DOI: "https://doi.org/10.1016/j.measurement.2010.01.010",
