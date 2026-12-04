@@ -61,45 +61,61 @@
 import { useState, useMemo } from "react";
 
 export default function JournalsPage({ journals = [] }) {
-  const [searchQuery, setSearchQuery] = useState("");
-  const [selectedYear, setSelectedYear] = useState("all");
+  const [search, setSearch] = useState("");
+  const [year, setYear] = useState("all");
 
-  const years = useMemo(
-    () => [...new Set(journals.map((j) => j.year))].sort((a, b) => b - a),
-    [journals]
-  );
+  const years = useMemo(() => [...new Set(journals.map((j) => j.year))].sort((a, b) => b - a), [journals]);
 
-  const filteredJournals = useMemo(() => {
-    const q = searchQuery.toLowerCase().trim();
-    return journals.filter((item) => {
-      const matchesYear = selectedYear === "all" || String(item.year) === String(selectedYear);
-      const matchesSearch = !q || [item.title, item.authors, item.journal, item.doi].some((f) => f?.toLowerCase().includes(q));
-      return matchesYear && matchesSearch;
-    });
-  }, [journals, searchQuery, selectedYear]);
+  const filtered = useMemo(() => {
+    const q = search.toLowerCase().trim();
+    return journals.filter(
+      (j) =>
+        (year === "all" || String(j.year) === String(year)) &&
+        (!q || [j.title, j.authors, j.journal, j.doi].some((f) => f?.toLowerCase().includes(q)))
+    );
+  }, [journals, search, year]);
 
   return (
     <div className="max-w-6xl mx-auto px-5 py-10">
+      <h1 className="text-3xl font-bold text-slate-900 pb-2 border-b border-gray-200 mb-6">Journal Publications</h1>
+
       <div className="flex flex-wrap items-center gap-3 mb-8">
         <div className="flex items-center gap-2 flex-1 min-w-[240px] max-w-md">
           <label htmlFor="journal-search" className="text-sm font-semibold text-slate-700 whitespace-nowrap">Search</label>
-          <input id="journal-search" type="text" value={searchQuery} onChange={(e) => setSearchQuery(e.target.value)} placeholder="Title, author, journal, DOI..." className="w-full px-3 py-1.5 text-sm text-slate-900 bg-white border border-gray-300 rounded-md placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-[#7a1c1c] focus:border-[#7a1c1c]" />
+          <input id="journal-search" type="text" value={search} onChange={(e) => setSearch(e.target.value)} placeholder="Title, author, journal, DOI..." className="w-full px-3 py-1.5 text-sm text-slate-900 bg-white border border-gray-300 rounded-md placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-[#7a1c1c] focus:border-[#7a1c1c]" />
         </div>
 
         <div className="flex items-center gap-2">
           <label htmlFor="year-filter" className="text-sm font-semibold text-slate-700 whitespace-nowrap">Year</label>
-          <select id="year-filter" value={selectedYear} onChange={(e) => setSelectedYear(e.target.value)} className="px-3 py-1.5 text-sm font-semibold text-slate-900 bg-white border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#7a1c1c] focus:border-[#7a1c1c] cursor-pointer">
+          <select id="year-filter" value={year} onChange={(e) => setYear(e.target.value)} className="px-3 py-1.5 text-sm font-semibold text-slate-900 bg-white border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#7a1c1c] focus:border-[#7a1c1c] cursor-pointer">
             <option value="all">All years</option>
-            {years.map((year) => <option key={year} value={year}>{year}</option>)}
+            {years.map((y) => <option key={y} value={y}>{y}</option>)}
           </select>
         </div>
 
-        <span className="text-sm text-gray-500 whitespace-nowrap">
-          {filteredJournals.length} {filteredJournals.length === 1 ? "result" : "results"}
-        </span>
+        <span className="text-sm text-gray-500 whitespace-nowrap">{filtered.length} {filtered.length === 1 ? "result" : "results"}</span>
       </div>
 
-      {/* Render filteredJournals below */}
+      {filtered.length === 0 ? (
+        <p className="text-slate-600 text-sm">No publications match your search criteria.</p>
+      ) : (
+        <ol className="space-y-4 list-decimal pl-5 text-slate-800">
+          {filtered.map((item, idx) => (
+            <li key={item.id ?? idx} className="pl-1">
+              <p className="font-semibold text-slate-900">{item.title}</p>
+              <p className="text-sm text-slate-700">{item.authors}</p>
+              <p className="text-sm text-slate-600">
+                <span className="italic">{item.journal}</span>
+                {item.volume && `, ${item.volume}`}
+                {item.year && ` (${item.year})`}
+                {item.doi && (
+                  <> · <a href={item.doi.startsWith("http") ? item.doi : `https://doi.org/${item.doi}`} target="_blank" rel="noopener noreferrer" className="font-semibold text-[#7a1c1c] underline underline-offset-2 hover:opacity-80">DOI</a></>
+                )}
+              </p>
+            </li>
+          ))}
+        </ol>
+      )}
     </div>
   );
 }
