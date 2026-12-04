@@ -56,7 +56,6 @@
 // };
 
 // export default page;
-
 "use client";
 import { useState, useMemo } from "react";
 
@@ -66,14 +65,17 @@ export default function JournalsPage({ journals = [] }) {
 
   const years = useMemo(() => [...new Set(journals.map((j) => j.year))].sort((a, b) => b - a), [journals]);
 
-  const filtered = useMemo(() => {
+  const isFiltered = search.trim() !== "" || year !== "all";
+
+  const displayed = useMemo(() => {
+    if (!isFiltered) return journals;
     const q = search.toLowerCase().trim();
     return journals.filter(
       (j) =>
         (year === "all" || String(j.year) === String(year)) &&
         (!q || [j.title, j.authors, j.journal, j.doi].some((f) => f?.toLowerCase().includes(q)))
     );
-  }, [journals, search, year]);
+  }, [journals, search, year, isFiltered]);
 
   return (
     <div className="max-w-6xl mx-auto px-5 py-10">
@@ -93,14 +95,14 @@ export default function JournalsPage({ journals = [] }) {
           </select>
         </div>
 
-        <span className="text-sm text-gray-500 whitespace-nowrap">{filtered.length} {filtered.length === 1 ? "result" : "results"}</span>
+        <span className="text-sm text-gray-500 whitespace-nowrap">{displayed.length} {displayed.length === 1 ? "result" : "results"}</span>
       </div>
 
-      {filtered.length === 0 ? (
+      {displayed.length === 0 ? (
         <p className="text-slate-600 text-sm">No publications match your search criteria.</p>
       ) : (
         <ol className="space-y-4 list-decimal pl-5 text-slate-800">
-          {filtered.map((item, idx) => (
+          {displayed.map((item, idx) => (
             <li key={item.id ?? idx} className="pl-1">
               <p className="font-semibold text-slate-900">{item.title}</p>
               <p className="text-sm text-slate-700">{item.authors}</p>
