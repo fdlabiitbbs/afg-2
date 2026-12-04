@@ -145,7 +145,7 @@ const experience = [
 
 const page = () => (
   <div className="max-w-6xl mx-auto px-5 py-10">
-<div className="max-w-6xl mx-auto px-5 py-10">
+    <div className="max-w-6xl mx-auto px-5 py-10">
       <section className="grid grid-cols-1 md:grid-cols-12 gap-10 items-start mb-14">
         <div className="md:col-span-4 flex flex-col items-center md:items-start">
           <div className="w-[280px]">
@@ -185,19 +185,18 @@ const page = () => (
       </div>
       <div className="space-y-10">
         <div>
-          <h2 className="text-2xl font-bold text-slate-900 pb-2 border-b border-gray-200 mb-5">Education</h2>
-          <ul className="list-disc pl-5 space-y-3 text-slate-800">
-            {Education.map((item) => <li key={item.id}>{item.degree}</li>)}
-          </ul>
-        </div>
-      </div>
-      <div>
         <h2 className="text-2xl font-bold text-slate-900 pb-2 border-b border-gray-200 mb-5">Awards and Recognition</h2>
         <ul className="list-disc pl-5 space-y-3 text-slate-800">
           {Awards.map((prize) => <li key={prize.id}>{prize.award}</li>)}
         </ul>
       </div>
-      
+      </div>
+        <div>
+          <h2 className="text-2xl font-bold text-slate-900 pb-2 border-b border-gray-200 mb-5">Education</h2>
+          <ul className="list-disc pl-5 space-y-3 text-slate-800">
+            {Education.map((item) => <li key={item.id}>{item.degree}</li>)}
+          </ul>
+        </div>
     </section>
 
     <Team />
