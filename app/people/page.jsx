@@ -172,31 +172,32 @@ const page = () => (
     </div>
 
     <section className="grid grid-cols-1 md:grid-cols-2 gap-12 mb-14">
-      <div>
-        <h2 className="text-2xl font-bold text-slate-900 pb-2 border-b border-gray-200 mb-5">Experience</h2>
-        <ul className="space-y-6">
-          {experience.map((exp, i) => (
-            <li key={i}>
-              <div className="font-bold text-[#7a1c1c] mb-1">{exp.period}</div>
-              <div className="text-slate-900">{exp.role}</div>
-            </li>
-          ))}
-        </ul>
-      </div>
       <div className="space-y-10">
         <div>
-        <h2 className="text-2xl font-bold text-slate-900 pb-2 border-b border-gray-200 mb-5">Awards and Recognition</h2>
-        <ul className="list-disc pl-5 space-y-3 text-slate-800">
-          {Awards.map((prize) => <li key={prize.id}>{prize.award}</li>)}
-        </ul>
-      </div>
-      </div>
+          <h2 className="text-2xl font-bold text-slate-900 pb-2 border-b border-gray-200 mb-5">Experience</h2>
+          <ul className="space-y-6">
+            {experience.map((exp, i) => (
+              <li key={i}>
+                <div className="font-bold text-[#7a1c1c] mb-1">{exp.period}</div>
+                <div className="text-slate-900">{exp.role}</div>
+              </li>
+            ))}
+          </ul>
+        </div>
         <div>
           <h2 className="text-2xl font-bold text-slate-900 pb-2 border-b border-gray-200 mb-5">Education</h2>
           <ul className="list-disc pl-5 space-y-3 text-slate-800">
             {Education.map((item) => <li key={item.id}>{item.degree}</li>)}
           </ul>
         </div>
+      </div>
+
+      <div>
+        <h2 className="text-2xl font-bold text-slate-900 pb-2 border-b border-gray-200 mb-5">Awards and Recognition</h2>
+        <ul className="list-disc pl-5 space-y-3 text-slate-800">
+          {Awards.map((prize) => <li key={prize.id}>{prize.award}</li>)}
+        </ul>
+      </div>
     </section>
 
     <Team />
