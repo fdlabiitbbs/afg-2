@@ -145,12 +145,14 @@ const experience = [
 
 const page = () => (
   <div className="max-w-6xl mx-auto px-5 py-10">
-    <div className="max-w-6xl mx-auto px-5 py-10">
+<div className="max-w-6xl mx-auto px-5 py-10">
       <section className="grid grid-cols-1 md:grid-cols-12 gap-10 items-start mb-14">
         <div className="md:col-span-4 flex flex-col items-center md:items-start">
-          <h2 className="font-bold text-3xl mb-4 text-slate-900">Principal Investigator</h2>
-          <Image className="object-cover object-center rounded h-[350px] w-[280px] border border-gray-300" alt="Dr. Venugopal Arumuru" src={profilePic} />
-          <h2 className="font-bold text-2xl mt-4 text-slate-900">Dr. Venugopal Arumuru</h2>
+          <div className="w-[280px]">
+            <h2 className="font-bold text-[25px] leading-tight mb-4 text-slate-900">Principal Investigator</h2>
+            <Image className="object-cover object-center rounded h-[350px] w-[280px] border border-gray-300" alt="Dr. Venugopal Arumuru" src={profilePic} />
+            <h2 className="font-bold text-[22px] leading-tight mt-4 text-slate-900">Dr. Venugopal Arumuru</h2>
+          </div>
         </div>
 
         <div className="md:col-span-8 space-y-4 text-base text-slate-800 md:self-center">
