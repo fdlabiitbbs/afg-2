@@ -46,14 +46,13 @@
 
 // export default page;
 
-
 "use client";
 
 import { useState } from "react";
 import { ResearchContent } from "@/constants";
 import Image from "next/image";
 
-const ResearchCard = ({ research, index }: { research: any; index: number }) => {
+const ResearchCard = ({ research, index }) => {
   const [expanded, setExpanded] = useState(false);
 
   return (
@@ -64,7 +63,7 @@ const ResearchCard = ({ research, index }: { research: any; index: number }) => 
       <div className="flex w-full flex-col justify-center p-6 md:w-1/2 md:p-8">
         <h2 className="mb-4 text-2xl font-semibold text-slate-900">{research.title}</h2>
         <div className={`space-y-2 overflow-hidden text-justify leading-relaxed text-slate-600 ${expanded ? "" : "max-h-[180px]"}`}>
-          {research.content.map((content: string, i: number) => <p key={i}>{content}</p>)}
+          {research.content.map((content, i) => <p key={i}>{content}</p>)}
         </div>
         <button onClick={() => setExpanded(!expanded)} className="mt-3 w-fit text-sm font-semibold text-cyan-700 transition-colors hover:text-cyan-900">
           {expanded ? "Show less ↑" : "Expand ↓"}
@@ -74,7 +73,7 @@ const ResearchCard = ({ research, index }: { research: any; index: number }) => 
   );
 };
 
-const page = () => {
+const Page = () => {
   return (
     <main className="bg-white">
       <div className="container mx-auto px-5 py-12">
@@ -87,4 +86,4 @@ const page = () => {
   );
 };
 
-export default page;
+export default Page;
