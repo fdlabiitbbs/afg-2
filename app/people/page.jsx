@@ -160,7 +160,9 @@ const page = () => (
           <div>
             <p className="font-bold text-[#7a1c1c]">Room No. 318</p>
             <p className="font-bold text-[#7a1c1c]">School of Mechanical Sciences</p>
-            <p>Indian Institute of Technology Bhubaneswar, Argul, Jatni, Khordha, Odisha 752050, India</p>
+            <p>Indian Institute of Technology Bhubaneswar,</p>
+            <p>Argul, Jatni, Khordha - 752050</p>
+            <p>Odisha, India</p>
           </div>
           <div className="space-y-1">
             <p><span className="font-bold text-[#7a1c1c]">Phone:</span> +91 674-713-7146</p>

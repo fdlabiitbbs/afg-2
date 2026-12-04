@@ -1523,7 +1523,7 @@ export const AlumniNames = [
     id: 15,
     name: "Dhruv Kuvar",
     degree: "B.Tech",
-    description: "",
+    description: "Dhruv evaluated the performance effects of modified Archimedes wind turbine blades through wind tunnel testing.",
     //image: Dhruv,
     currentPosition: "Management Trainee  at BPCL.",
   },

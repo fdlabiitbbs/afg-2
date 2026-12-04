@@ -48,6 +48,7 @@ const page = () => {
     <main className="bg-white">
       {/* INTRODUCTORY BANNER */}
       <section className="relative overflow-hidden bg-[#0B1D32]">
+        {/* <Image src="/images/facilities-banner.jpg" alt="Applied Fluids Group research laboratory" fill priority className="object-cover opacity-30" /> */}
         <div className="absolute inset-0 bg-gradient-to-r from-[#0B1D32] via-[#0B1D32]/90 to-[#0B1D32]/60" />
         <div className="relative mx-auto flex min-h-[280px] max-w-7xl flex-col justify-center px-6 py-16 md:min-h-[320px] md:px-10">
           <h1 className="mb-4 text-4xl font-bold text-white md:text-5xl">Research Facilities</h1>
