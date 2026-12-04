@@ -52,20 +52,20 @@ import { useState } from "react";
 import { ResearchContent } from "@/constants";
 import Image from "next/image";
 
-const ResearchCard = ({ research, index }) => {
+const ResearchSection = ({ research, index }) => {
   const [expanded, setExpanded] = useState(false);
 
   return (
-    <section className={`flex flex-col items-stretch overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition-shadow hover:shadow-md md:flex-row ${index % 2 !== 0 ? "md:flex-row-reverse" : ""}`}>
-      <div className="relative min-h-[280px] w-full md:min-h-[320px] md:w-1/2">
-        <Image src={research.image} alt={research.title} fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
+    <section className={`flex flex-col items-center gap-8 py-10 md:flex-row md:gap-12 ${index % 2 !== 0 ? "md:flex-row-reverse" : ""}`}>
+      <div className="relative h-[260px] w-full shrink-0 md:h-[320px] md:w-[45%]">
+        <Image src={research.image} alt={research.title} fill sizes="(max-width: 768px) 100vw, 45vw" className="object-contain" />
       </div>
-      <div className="flex w-full flex-col justify-center p-6 md:w-1/2 md:p-8">
-        <h2 className="mb-4 text-2xl font-semibold text-slate-900">{research.title}</h2>
-        <div className={`space-y-2 overflow-hidden text-justify leading-relaxed text-slate-600 ${expanded ? "" : "max-h-[180px]"}`}>
+      <div className="w-full md:w-[55%]">
+        <h2 className="mb-4 text-2xl font-semibold text-slate-900 md:text-3xl">{research.title}</h2>
+        <div className={`space-y-3 overflow-hidden text-justify leading-7 text-slate-600 ${expanded ? "" : "max-h-[210px]"}`}>
           {research.content.map((content, i) => <p key={i}>{content}</p>)}
         </div>
-        <button onClick={() => setExpanded(!expanded)} className="mt-3 w-fit text-sm font-semibold text-cyan-700 transition-colors hover:text-cyan-900">
+        <button onClick={() => setExpanded(!expanded)} className="mt-3 text-sm font-semibold text-cyan-700 hover:text-cyan-900">
           {expanded ? "Show less ↑" : "Expand ↓"}
         </button>
       </div>
@@ -76,10 +76,10 @@ const ResearchCard = ({ research, index }) => {
 const Page = () => {
   return (
     <main className="bg-white">
-      <div className="container mx-auto px-5 py-12">
-        <h1 className="mb-8 text-3xl font-bold text-slate-900 md:text-4xl">Research Areas</h1>
-        <div className="space-y-8">
-          {ResearchContent.map((research, index) => <ResearchCard key={research.id} research={research} index={index} />)}
+      <div className="container mx-auto px-5 py-10">
+        <h1 className="mb-4 text-3xl font-bold text-slate-900 md:text-4xl">Research Areas</h1>
+        <div className="divide-y divide-slate-200">
+          {ResearchContent.map((research, index) => <ResearchSection key={research.id} research={research} index={index} />)}
         </div>
       </div>
     </main>
