@@ -147,6 +147,7 @@ const page = () => (
   <div className="max-w-6xl mx-auto px-5 py-10">
     <section className="grid grid-cols-1 md:grid-cols-12 gap-10 items-start mb-14">
       <div className="md:col-span-4 flex flex-col items-center md:items-start">
+        <h2 className="font-bold text-2xl mb-4 text-[#8B1A1A]">Principal Investigator</h2>
         <Image className="object-cover object-center rounded h-[350px] w-[280px] border border-gray-300" alt="Dr. Venugopal Arumuru" src={profilePic} />
         <h2 className="font-bold text-2xl mt-4 text-slate-900">Dr. Venugopal Arumuru</h2>
       </div>
@@ -162,26 +163,11 @@ const page = () => (
           <p><span className="font-bold text-[#7a1c1c]">Phone:</span> +91 674-713-7146</p>
           <p><span className="font-bold text-[#7a1c1c]">Email:</span> venugopal@iitbbs.ac.in</p>
         </div>
-        <a href="https://scholar.google.com/" target="_blank" rel="noopener noreferrer" className="inline-block font-bold text-[#7a1c1c] underline underline-offset-4 hover:opacity-80">Google Scholar</a>
+        <a href="https://scholar.google.co.in/citations?user=1N1daS8AAAAJ&hl=en" target="_blank" rel="noopener noreferrer" className="inline-block font-bold text-[#7a1c1c] underline underline-offset-4 hover:opacity-80">Google Scholar</a>
       </div>
     </section>
 
     <section className="grid grid-cols-1 md:grid-cols-2 gap-12 mb-14">
-      <div className="space-y-10">
-        <div>
-          <h2 className="text-2xl font-bold text-slate-900 pb-2 border-b border-gray-200 mb-5">Education</h2>
-          <ul className="list-disc pl-5 space-y-3 text-slate-800">
-            {Education.map((item) => <li key={item.id}>{item.degree}</li>)}
-          </ul>
-        </div>
-        <div>
-          <h2 className="text-2xl font-bold text-slate-900 pb-2 border-b border-gray-200 mb-5">Awards and Recognition</h2>
-          <ul className="list-disc pl-5 space-y-3 text-slate-800">
-            {Awards.map((prize) => <li key={prize.id}>{prize.award}</li>)}
-          </ul>
-        </div>
-      </div>
-
       <div>
         <h2 className="text-2xl font-bold text-slate-900 pb-2 border-b border-gray-200 mb-5">Experience</h2>
         <ul className="space-y-6">
@@ -193,6 +179,21 @@ const page = () => (
           ))}
         </ul>
       </div>
+      <div className="space-y-10">
+        <div>
+          <h2 className="text-2xl font-bold text-slate-900 pb-2 border-b border-gray-200 mb-5">Education</h2>
+          <ul className="list-disc pl-5 space-y-3 text-slate-800">
+            {Education.map((item) => <li key={item.id}>{item.degree}</li>)}
+          </ul>
+        </div>
+      </div>
+      <div>
+        <h2 className="text-2xl font-bold text-slate-900 pb-2 border-b border-gray-200 mb-5">Awards and Recognition</h2>
+        <ul className="list-disc pl-5 space-y-3 text-slate-800">
+          {Awards.map((prize) => <li key={prize.id}>{prize.award}</li>)}
+        </ul>
+      </div>
+      
     </section>
 
     <Team />
