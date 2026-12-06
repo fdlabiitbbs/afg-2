@@ -107,31 +107,7 @@ function Navtwo() {
           </Link>
         </div>
       </div>
-
-      {/* MOBILE NAVIGATION
-      <div className={`${navbar ? "block" : "hidden"} border-t border-slate-800 bg-black px-4 pb-5 pt-3 lg:hidden`}>
-        <div className="flex flex-col gap-1">
-          <Link href="/" className={linkClass("/")} onClick={closeNavbar}>Home</Link>
-          <Link href="/people" className={linkClass("/people")} onClick={closeNavbar}>People</Link>
-          <Link href="/research" className={linkClass("/research")} onClick={closeNavbar}>Research</Link>
-          <Link href="/research-facilities" className={linkClass("/research-facilities")} onClick={closeNavbar}>Facilities</Link>
-          <Link href="/journals" className={linkClass("/journals")} onClick={closeNavbar}>Journals</Link>
-          <Link href="/conferences" className={linkClass("/conferences")} onClick={closeNavbar}>Conferences</Link>
-          <Link href="/projects" className={linkClass("/projects")} onClick={closeNavbar}>Projects</Link>
-          <Link href="/technologies-developed" className={linkClass("/technologies-developed")} onClick={closeNavbar}>Technologies Developed</Link>
-
-          <Link
-            href="https://scholar.google.co.in/citations?user=1N1daS8AAAAJ&hl=en"
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={closeNavbar}
-            className="mt-2 inline-flex w-fit items-center rounded-md p-2 transition-colors hover:bg-slate-700"
-            aria-label="Google Scholar profile"
-          >
-            <Image src={googleScholar} alt="Google Scholar" width={96} height={32} className="h-8 w-auto object-contain" />
-          </Link>
-        </div>
-      </div> */}
+      
       {/* MOBILE NAVIGATION */}
 <div className={`${navbar ? "block" : "hidden"} border-t border-slate-800 bg-black px-4 pb-5 pt-3 lg:hidden`}>
   <div className="flex flex-col gap-1">

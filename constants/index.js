@@ -71,7 +71,7 @@ export const ResearchFacilities = [
   {
     id: 6,
     title: "Computational Facility",
-    content: "Multiple Dedicated computational servers with 64 and 48 cores are available to perform high-end Computational Fluid Dynamics Simulations.",
+    content: "The lab is equipped with high-performance computing facilities, featuring systems with up to 256 GB RAM, to support computationally intensive research in CFD and numerical simulations. We utilize parallel computing frameworks and scientific computing libraries for large-scale computations. The group is also actively exploring data-driven approaches, including machine learning, to advance computational modelling and simulation.",
     image: CAD_lab,
   },
   {
