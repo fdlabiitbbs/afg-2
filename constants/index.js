@@ -1156,8 +1156,41 @@ export const Journals = [
     DOI: "https://doi.org/10.1016/j.ijthermalsci.2026.111553",
     impactFactor: 4.9,
   },
-      
 ];
+
+export const JournalImpactFactors = {
+  "AIP Advances": 1.7,
+  "Applied Thermal Engineering": 6.9,
+  "Chemical Engineering & Technology": 2.2,
+  "Energy Conversion and Management": 10.9,
+  "Experimental Heat Transfer": 3.1,
+  "Flow Measurement and Instrumentation": 2.4,
+  "Fluids": 1.8,
+  "IEEE Sensors": 4.5,
+  "IEEE Transactions on Instrumentation and Measurement": 7.0,
+  "International Communications in Heat and Mass Transfer": 6.4,
+  "International Journal of Heat and Mass Transfer": 6.6,
+  "International Journal of Mechanical Sciences": 6.8,
+  "International Journal of Thermal Sciences": 4.9,
+  "Journal of Energy Storage": 10.7,
+  "Journal of Enhanced Heat Transfer": 1.5,
+  "Journal of Fluids and Structures": 3.5,
+  "Journal of Fluids Engineering, ASME -2017": 2.0,
+  "Journal of Process Mechanical Engineering": 2.4,
+  "Journal of Thermal Science and Engineering Applications: ASME": 2.2,
+  "Journal of Turbulence": 1.9,
+  "Journal of Visualization": 2.0,
+  "Measurement": 5.6,
+  "npj Thermal science and Engineering": null,
+  "Photonics Research": 7.1,
+  "Physics of Fluids": 3.8,
+  "Review of Scientific Instruments": 1.6,
+  "Risk Analysis": 4.3,
+  "Sadhana": 1.6,
+  "Scientific Reports": 4.9,
+  "Sensors and Actuators A: Physical": 4.9,
+  "Springer Nature": null
+};
 
 export const sponsoredProjects = [
   {
