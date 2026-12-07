@@ -1153,7 +1153,7 @@ export const Journals = [
     Title: "Heat transfer enhancement and energy effectiveness of beat-driven synthetic jets for impingement cooling.",
     Journal: "International Journal of Thermal Sciences",
     Volume_Issue_Year_Pages: ["2026","234","111553"],
-    DOI: "https://doi.org/10.1016/j.ijthermalsci.2026.111553.",
+    DOI: "https://doi.org/10.1016/j.ijthermalsci.2026.111553",
     impactFactor: 4.9,
   },
       
