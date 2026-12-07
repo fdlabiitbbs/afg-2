@@ -878,7 +878,7 @@ export const Journals = [
     ID: 50,
     Authors: ["Vardhan Mittal", <b>Venugopal A</b>],
     Title: "Control of the von Kármán vortex street with focusing and vectoring of jet using synthetic jet array",
-    Journal: "Physics of Fluids ",
+    Journal: "Physics of Fluids",
     Volume_Issue_Year_Pages: ["2024", "36", "103630"],
     DOI: "https://doi.org/10.1063/5.0233485",
   },
@@ -1021,6 +1021,7 @@ export const Journals = [
 ];
 
 export const JournalImpactFactors = {
+  "Acta Mechanica": 4.0,
   "AIP Advances": 1.7,
   "Applied Thermal Engineering": 7.5,
   "Chemical Engineering & Technology": 2.0,
