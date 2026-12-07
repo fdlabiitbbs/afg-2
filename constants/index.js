@@ -1161,6 +1161,13 @@ export const Journals = [
 
 export const sponsoredProjects = [
   {
+    id: 10,
+    Project_Name: "Design and Development of Synthetic Jet-Based Coaxial Burner Technology for Efficient Combustion",
+    Funding_Agency: "Anusandhan National Research Foundation",
+    // Funding_Amount: "INR __ lakhs",
+    // Status: <b>Completed</b>,
+  },
+  {
     id: 1,
     Project_Name: "Fiber Reinforced cotton & polyester photonics fabrics with thermal comfort and illumination functionality",
     Funding_Agency: "Ministry of Textile",
@@ -1225,6 +1232,12 @@ export const sponsoredProjects = [
 ];
 
 export const consultancyProjects = [
+  {
+    id: 6,
+    Project_Name: "Design and Development of an Efficient Pneumatic Powder Conveying System",
+    // Funding_Agency: "Innocule Materials and Additives Private Limited",
+    // Funding_Amount: "",
+  },
   {
     id: 1,
     Project_Name: "Fitness Monitoring System and Pro diagnostics of LURO BURNER",
@@ -1342,14 +1355,14 @@ export const StudentNames = [
     id: 3,
     name: "Manapalli Srikanth",
     degree: "Ph.D.",
-    description: "Mr Srikanth's research investigates the physics of pulsed coaxial jets and their unsteady flow structures. He analyzes jet interaction, vortex dynamics, and mixing enhancement under pulsed operation. These insights support application in combustion.",
+    description: "Mr Srikanth's research investigates the physics of pulsed jets and their unsteady flow structures. He analyzes jet interaction, vortex dynamics, and mixing enhancement under pulsed operation. These insights support application in combustion.",
     image: Srikanth,
   },
   {
     id: 4,
     name: "Faruk Pinjari",
     degree: "Ph.D.",
-    description: "Faruk Pinjari is a PhD scholar joined under AICTE QIP scheme. His research focuses on the experimental design and development of compact modified Synthetic Jet Actuators (SJAs) for heat transfer enhancement, particularly in electronics cooling.",
+    description: "Faruk Pinjari is a PhD scholar joined under AICTE QIP scheme. His research focuses on the experimental design and development of compact Synthetic Jet Actuators (SJAs) for heat transfer enhancement, particularly in electronics cooling.",
     image: FarukPinjari,
   },
   {
@@ -1363,7 +1376,7 @@ export const StudentNames = [
     id: 6,
     name: "Ashwin Ravikumar",
     degree: "Dual Degree",
-    description: "Ashwin is investigating the symmetry-breaking instability and self-propulsion of bubbles (galloping) under vertical vibrations, with a focus on resonant shape oscillation experiments.",
+    description: "Ashwin is investigating the symmetry-breaking instability and self-propulsion of bubbles under vertical vibrations, with a focus on resonant shape oscillation experiments.",
     image: AshwinRavikumar,
   },
   {
