@@ -1107,8 +1107,7 @@ export const Journals = [
   {
     ID: 62,
     Authors: ["Jangyadatta Pasa","Md Mahbub Alam", <b>Venugopal A</b>,"Huaying Chen","Tinghai Cheng"],
-    Title:
-      "Advancements in Synthetic Jet for Flow Control and Heat Transfer: A Comprehensive Review",
+    Title: "Advancements in Synthetic Jet for Flow Control and Heat Transfer: A Comprehensive Review",
     Journal: "Fluids",
     Volume_Issue_Year_Pages: ["2026","11","22"],
     DOI: "https://doi.org/10.3390/fluids11010022",
@@ -1117,8 +1116,7 @@ export const Journals = [
 {
     ID: 63,
     Authors: ["Nilesh Samal","Vardhan Mittal,", <b>Venugopal A</b>],
-    Title:
-      "Orifice on oscillating diaphragm based compact synthetic jet actuator for enhanced thermal management",
+    Title: "Orifice on oscillating diaphragm based compact synthetic jet actuator for enhanced thermal management.",
     Journal: "Energy Conversion and Management",
     Volume_Issue_Year_Pages: ["2026","360","121585"],
     DOI: "https://doi.org/10.1016/j.enconman.2026.121585",
@@ -1127,8 +1125,7 @@ export const Journals = [
 {
     ID: 64,
     Authors: ["Dhruv S.Kuvar", <b>Venugopal A</b>],
-    Title:
-      "Bio-inspired mini axial fan for thermal management",
+    Title: "Bio-inspired mini axial fan for thermal management",
     Journal: "npj Thermal science and Engineering",
     Volume_Issue_Year_Pages: ["2026","12","1-12"],
     DOI: "https://doi.org/10.1038/s44435-026-00013-6",
@@ -1136,19 +1133,27 @@ export const Journals = [
   {
     ID: 65,
     Authors: ["Nandish Pai","Vardhan Mittal", <b>Venugopal A</b>],
-    Title:
-      "A closed hybrid electronics cooling device using liquid synthetic jet and phase change material",
+    Title: "A closed hybrid electronics cooling device using liquid synthetic jet and phase change material.",
     Journal: "Applied Thermal Engineering",
     Volume_Issue_Year_Pages: ["2026","307","133269"],
-    DOI: "10.1016/j.applthermaleng.2026.133269",
+    DOI: "https://doi.org/10.1016/j.applthermaleng.2026.133269",
   },
   {
     ID: 66,
     Authors: ["Rituraj Patel", <b>Venugopal A</b>], 
-    Title: "Impingement heat transfer performance of a square turbulent jet modified by slotted orifice synthetic jets",
+    Title: "Impingement heat transfer performance of a square turbulent jet modified by slotted orifice synthetic jets.",
     Journal: "International Journal of Thermal Sciences",
     Volume_Issue_Year_Pages: ["2026","232","111376"],
-    DOI: "10.1016/j.ijthermalsci.2026.111376",
+    DOI: "https://doi.org/10.1016/j.ijthermalsci.2026.111376",
+    impactFactor: 4.9,
+  },
+  {
+    ID: 67,
+    Authors: ["Atharv Anandrao", "Nitish Kumar", <b>Venugopal A</b>], 
+    Title: "Heat transfer enhancement and energy effectiveness of beat-driven synthetic jets for impingement cooling.",
+    Journal: "International Journal of Thermal Sciences",
+    Volume_Issue_Year_Pages: ["2026","234","111553"],
+    DOI: "https://doi.org/10.1016/j.ijthermalsci.2026.111553.",
     impactFactor: 4.9,
   },
       
