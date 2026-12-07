@@ -1571,6 +1571,11 @@ export const CorousalImages = [
 
 export const NewsFeed = [
   {
+    id: 6,
+    title: "Congratulations to Atharv A, on publishing his work in the International Journal of Thermal Sciences.",
+    category: "Publication",
+  },
+  {
     id: 5,
     title: "Congratulations to Nilesh, on being awarded the B.K. De Memorial Award: Most Innovative B.Tech. Thesis Project in IIT Bhubaneswar (2025-26)",
     category: "Achievement",
