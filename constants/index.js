@@ -25,6 +25,7 @@ import SagarDash from "../assets/SagarDash.jpeg";
 import ToletySrikanth from "../assets/ToletySrikanth.jpeg";
 import RayanSiddiqui from "../assets/RayanSiddiqui.jpeg";
 import VighneshPatil from "../assets/VighneshPatil.jpeg";
+import SayantaniModak from "../assets/SayantaniModak.jpeg";
 
 import CoAxialJets from "../assets/CoAxialJets.png";
 import FocusJets from "../assets/FocusJets.png";
@@ -1318,7 +1319,13 @@ export const StudentNames = [
     description: "Srikanth is working on develpment of horizontal axis  wind turbine leveraging longitudinal vortices",
     image: ToletySrikanth,
   },
-   
+  {
+    id: 13,
+    name: "Sayantani Modak",
+    degree: "B.Tech",
+    description: "Sayantani works on modeling and experimental characterization of synthetic jet haptic actuators",
+    image: SayantaniModak,
+  },
 ];
 
 export const AlumniNames = [
