@@ -17,17 +17,17 @@ export default function Home() {
         <News />
       </div>
 
-      {/* Banner - Updating automatically */}
-      <section className="bg-[#06458f] text-white">
-        <div className="mx-auto grid grid-cols-2 sm:grid-cols-4">
-          {statistics.map((stat, index) => (
-            <div key={index} className={`flex flex-col items-center justify-center text-center px-4 py-7 min-h-[130px] ${index !== statistics.length - 1 ? "border-r border-white/20" : ""}`}>
-              <h2 className="text-3xl md:text-4xl font-bold text-[#ffda4a] mb-1">{stat.number}+</h2>
-              <p className="text-[10px] md:text-[11px] font-semibold tracking-[2px] leading-tight max-w-[180px]">{stat.label}</p>
-            </div>
-          ))}
-        </div>
-      </section>
+    {/* Banner - Will update automatically */}
+    <section className="bg-[#F1F5F9] text-[#1E293B]">
+      <div className="mx-auto grid grid-cols-2 sm:grid-cols-4">
+        {statistics.map((stat, index) => (
+          <div key={index} className={`flex flex-col items-center justify-center text-center px-4 py-7 min-h-[130px] ${index !== statistics.length - 1 ? "border-r border-[#CBD5E1]" : ""}`}>
+            <h2 className="text-3xl md:text-4xl font-bold text-[#0F766E] mb-2">{stat.number}+</h2>
+            <p className="text-[10px] md:text-[11px] font-semibold tracking-[2px] leading-tight max-w-[180px] text-[#475569]">{stat.label}</p>
+          </div>
+        ))}
+      </div>
+    </section>
 
       <section className="body-font">
         <div className="container mx-auto flex px-5 py-24 md:flex-row flex-col items-center">
