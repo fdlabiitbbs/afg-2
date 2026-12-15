@@ -21,7 +21,7 @@ const getCategory = (degree = "") => {
 const Team = () => {
   const [activeTab, setActiveTab] = useState("Current Researchers");
   const [expandedPerson, setExpandedPerson] = useState(null);
-  const people = activeTab === "Current People" ? StudentNames : AlumniNames;
+  const people = activeTab === "Current Researchers" ? StudentNames : AlumniNames;
   const toggleDescription = (id) => {
     setExpandedPerson(expandedPerson === id ? null : id);
   };
@@ -32,7 +32,7 @@ const Team = () => {
 
       {/* Main Tabs */}
       <div className="flex justify-center border-b border-gray-200 mb-10">
-        {["Current People", "Alumni"].map((tab) => (
+        {["Current Researchers", "Alumni"].map((tab) => (
           <button key={tab} onClick={() => { setActiveTab(tab); setExpandedPerson(null); }} className={`px-8 py-3 text-lg font-semibold border-b-4 transition-colors ${activeTab === tab ? "border-blue-600 text-blue-600" : "border-transparent text-gray-500 hover:text-blue-600"}`}>
             {tab}
           </button>
