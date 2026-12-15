@@ -3,11 +3,11 @@ import Image from "next/image";
 import Slider from "@/components/Slider";
 import News from "@/components/News";
 import MainPagePic from "../assets/MainPagePic.png"
-import { Journals, Conferences, TechnologiesDeveloped, consultancyProjects } from "@/constants";
+import { Journals, Conferences, innovations, consultancyProjects } from "@/constants";
 
 const statistics = [{ number: Journals.length, label: "JOURNAL PUBLICATIONS" }, 
                     { number: Conferences.length, label: "CONFERENCE PUBLICATIONS" }, 
-                    { number: TechnologiesDeveloped.length, label: "PATENTS" }, 
+                    { number: innovations.length, label: "PATENTS" }, 
                     { number: consultancyProjects.length, label: "INDUSTRIAL COLLABORATIONS" }];
 
 export default function Home() {
