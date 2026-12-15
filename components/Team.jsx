@@ -19,7 +19,7 @@ const getCategory = (degree = "") => {
 };
 
 const Team = () => {
-  const [activeTab, setActiveTab] = useState("Current People");
+  const [activeTab, setActiveTab] = useState("Current Researchers");
   const [expandedPerson, setExpandedPerson] = useState(null);
   const people = activeTab === "Current People" ? StudentNames : AlumniNames;
   const toggleDescription = (id) => {
