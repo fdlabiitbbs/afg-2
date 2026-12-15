@@ -1,11 +1,11 @@
 import Image from "next/image";
-import { TechnologiesDeveloped } from "@/constants";
+import { innovations } from "@/constants";
 
 const page = () => {
   return (
     <>
       <div className="container mx-auto px-5 py-12 items-center text-justify">
-        <h1 className="title-font md:text-4xl text-3xl mb-4 font-medium">Technologies Developed</h1>
+        <h1 className="title-font md:text-4xl text-3xl mb-4 font-medium">Innovations</h1>
         <p className="leading-relaxed">
         On this page, you will find a comprehensive collection of technologies proposed and developed by our research group. Each technology is accompanied by a brief description of its features, benefits, and potential applications.
         </p>
@@ -22,7 +22,7 @@ const page = () => {
         </p>
       </div>
       <div>
-        {TechnologiesDeveloped.map((tech, index) => {
+        {innovations.map((tech, index) => {
           return (
             <section className="body-font" key={tech.id}>
               <div className="container mx-auto flex px-5 py-12 md:flex-row flex-col items-center">

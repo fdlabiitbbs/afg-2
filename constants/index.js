@@ -133,7 +133,7 @@ export const ResearchContent = [
   },
 ];
 
-export const TechnologiesDeveloped = [
+export const innovations = [
   {
     id: 1,
     title: "Vortex Cross-correlation Flowmeter",
