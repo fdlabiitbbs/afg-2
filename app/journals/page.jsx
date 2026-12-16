@@ -127,7 +127,7 @@ const Page = () => {
           return (
             <div key={j.ID} className="py-3 px-2 hover:bg-slate-50/70 rounded-md flex flex-col md:flex-row md:items-center justify-between gap-3">
               <div className="flex items-start gap-3">
-                <span className="text-sm font-semibold text-slate-500 tabular-nums w-8 shrink-0 pt-0.5 text-right">{filtered.length - idx}.</span>
+                <span className="text-sm font-semibold text-black tabular-nums w-8 shrink-0 pt-0.5 text-right">{filtered.length - idx}.</span>
                 <div className="space-y-0.5">
                   <h2 className="text-[15px] font-semibold text-slate-900">{typeof j.Title === "string" ? j.Title.replace(/\.+$/, "") : j.Title}</h2>
                   <p className="text-sm text-slate-600">{j.Authors.map((a, i) => <React.Fragment key={i}>{a}{i < j.Authors.length - 1 ? ", " : ""}</React.Fragment>)}</p>

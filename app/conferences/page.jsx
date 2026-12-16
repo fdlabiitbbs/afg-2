@@ -8,6 +8,7 @@ const page = () => {
     <div>
       <section>
         <h1 className="text-3xl font-bold lg:ml-20 md:ml-12 ml-8 mt-8">Conferences</h1>
+        <p>Conference proceedings on this page are listed updated up to 2024. For recent publications, please refer to the Journals section.</p>
         <br />
         <div className="lg:ml-20 md:ml-12 ml-8">
           <ol style={{ listStyle: "decimal" }} reversed>
