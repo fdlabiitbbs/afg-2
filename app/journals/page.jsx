@@ -77,6 +77,7 @@ const Page = () => {
   const [search, setSearch] = useState("");
   const [year, setYear] = useState("all");
   const [copiedId, setCopiedId] = useState(null);
+
   const reversed = useMemo(() => [...Journals].reverse(), []);
   const years = useMemo(
     () => [...new Set(reversed.flatMap((j) => (j.Volume_Issue_Year_Pages || []).map((v) => String(v).match(/\b(19|20)\d{2}\b/)?.[0]).filter(Boolean)))].sort((a, b) => b - a),
@@ -120,27 +121,26 @@ const Page = () => {
         <span className="text-sm text-slate-500 ml-auto">{filtered.length} {filtered.length === 1 ? "result" : "results"}</span>
       </div>
 
-      <div className="divide-y divide-slate-200 border-b border-slate-200">
+      <div className="pt-2">
         {filtered.map((j, idx) => {
           const impact = JournalImpactFactors[j.Journal] ?? JournalImpactFactors[getText(j.Journal).trim()];
-          const btn = "px-2.5 py-1 text-xs font-medium text-slate-700 bg-white border border-slate-300 rounded hover:border-[#0F2942] hover:text-[#0F2942] cursor-pointer";
           return (
-            <div key={j.ID} className="py-3.5 px-2 hover:bg-slate-50/70 flex flex-col md:flex-row md:items-center justify-between gap-3">
+            <div key={j.ID} className="py-3 px-2 hover:bg-slate-50/70 rounded-md flex flex-col md:flex-row md:items-center justify-between gap-3">
               <div className="flex items-start gap-3">
                 <span className="text-sm font-semibold text-slate-500 tabular-nums w-8 shrink-0 pt-0.5 text-right">{filtered.length - idx}.</span>
                 <div className="space-y-0.5">
                   <h2 className="text-[15px] font-semibold text-slate-900">{typeof j.Title === "string" ? j.Title.replace(/\.+$/, "") : j.Title}</h2>
                   <p className="text-sm text-slate-600">{j.Authors.map((a, i) => <React.Fragment key={i}>{a}{i < j.Authors.length - 1 ? ", " : ""}</React.Fragment>)}</p>
                   <p className="text-sm text-slate-500">
-                    <span className="font-medium text-[#0F2942]">{j.Journal}</span>
-                    {impact != null && <span className="text-slate-600"> (IF={impact})</span>}
+                    <span className="font-medium text-blue-700">{j.Journal}</span>
+                    {impact != null && <span className="text-red-600"> (IF={impact})</span>}
                     {j.Volume_Issue_Year_Pages?.length > 0 && <> • {j.Volume_Issue_Year_Pages.map((v, i) => <React.Fragment key={i}>{v}{i < j.Volume_Issue_Year_Pages.length - 1 ? ", " : ""}</React.Fragment>)}</>}
                   </p>
                 </div>
               </div>
               <div className="flex items-center gap-2 pl-11 md:pl-0 shrink-0">
-                {j.DOI && <a href={j.DOI} target="_blank" rel="noopener noreferrer" className={btn}>DOI ↗</a>}
-                <button type="button" onClick={() => copyBibtex(j)} className={btn}>{copiedId === j.ID ? "Copied" : "BibTeX"}</button>
+                {j.DOI && <a href={j.DOI} target="_blank" rel="noopener noreferrer" className="px-2.5 py-1 text-xs font-medium text-red-600 bg-white border border-slate-300 rounded hover:border-red-600">DOI</a>}
+                <button type="button" onClick={() => copyBibtex(j)} className="px-2.5 py-1 text-xs font-medium text-slate-700 bg-white border border-slate-300 rounded hover:border-[#0F2942] hover:text-[#0F2942] cursor-pointer">{copiedId === j.ID ? "Copied" : "BibTeX"}</button>
               </div>
             </div>
           );
