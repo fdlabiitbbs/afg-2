@@ -50,7 +50,7 @@ const Footer = () => {
         {/* Copyright */}
         <div className="mt-12 border-t border-slate-700 pt-6">
           <div className="flex flex-col items-center justify-between gap-3 text-center text-xs text-gray-400 sm:flex-row sm:text-left">
-            <p>© 2023 Applied Fluids Group. All Rights Reserved.</p>
+            <p>© 2026 Applied Fluids Group. All Rights Reserved.</p>
             <p>Indian Institute of Technology Bhubaneswar</p>
           </div>
         </div>

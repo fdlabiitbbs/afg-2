@@ -11,7 +11,7 @@ const page = () => {
         <div className="absolute inset-0 bg-gradient-to-r from-[#0B1D32] via-[#0B1D32]/90 to-[#0B1D32]/60" />
         <div className="relative mx-auto flex min-h-[280px] max-w-7xl flex-col justify-center px-6 py-16 md:min-h-[320px] md:px-10">
           <h1 className="mb-4 text-4xl font-bold text-white md:text-5xl">Research Facilities</h1>
-          <p className="max-w-2xl text-base leading-relaxed text-slate-300 md:text-lg">Applied Fluids Group is equiped with advanced experimental and computational facilities supporting research in fluid mechanics and related areas.</p>
+          <p className="max-w-2xl text-base leading-relaxed text-slate-300 md:text-lg">Applied Fluids Group is equipped with advanced experimental and computational facilities supporting research in fluid mechanics and related areas.</p>
         </div>
       </section>
 
