@@ -1397,7 +1397,7 @@ export const AlumniNames = [
     id: 9,
     name: "Vardhan Mittal",
     degree: "Dual Degree",
-    description: "Mr. Vardhan M worked on synthetic jet-based flow control devices for boundary layer transition control and flow separation mitigation to improve aerodynamics performance of airfoils.",
+    description: "Mr. Vardhan M worked on synthetic jet based flow control devices for drag reduction and flow separation mitigation of bluff bodies and airfoils.",
     //image: VardhanMittal,
     currentPosition: "PhD at Purdue University, Indiana, USA.",
   },
