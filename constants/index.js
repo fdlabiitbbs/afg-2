@@ -5,18 +5,11 @@ import patent4 from "../assets/patent4.png";
 import patent5 from "../assets/patent5.jpg";
 import patent6 from "../assets/patent6.jpg";
 import patent7 from "../assets/patent7.jpg";
+
 import BlankHumanTemp from "../assets/BlankHumanTemp.jpg";
-import SamarendraPanda from "../assets/SamarendraPanda.jpg";
-import VardhanMittal from "../assets/VardhanMittal.jpg";
 import SidharthaSankar from "../assets/SidharthaSankar.jpg";
-import RakeshNandan from "../assets/RakeshNandan.jpg";
-import JangyadattaPasa from "../assets/JangyadattaPasa.jpg";
-import PranavPP from "../assets/PranavPP.jpg";
 import NitishKumar from "../assets/NitishKumar.jpg";
-import KondareddyMourya from "../assets/KondareddyMourya.jpg";
-import ChandanSethi from "../assets/ChandanSethi.jpg";
 import Srikanth from "../assets/Srikanth.jpg";
-import NileshSamal from "../assets/Nilesh.jpeg";
 import FarukPinjari from "../assets/Faruk Pinjari.jpeg";
 import RiturajPatel from "../assets/RiturajPatel.jpeg";
 import AshwinRavikumar from "../assets/AshwinRavikumar.jpeg";
@@ -1374,7 +1367,6 @@ export const AlumniNames = [
     name: "Atharva Anandarao",
     degree: "M.Tech",
     description: "Mr. Atharv's research focused on signal modulation techniques to enhance synthetic jet dynamics, turbulent mixing, and energy efficiency. Using PIV, Hotwire Anemometry and  Infrared Thermography, he investigated flow-field and temperature distributions to understand the underlying fluid dynamics and heat transfer mechanisms.",
-    //image: ,
     currentPosition: "Mechanical Engineer at Dar.",
   },
   {
@@ -1382,7 +1374,6 @@ export const AlumniNames = [
     name: "Suvendu Shekhar Behera",
     degree: "M.Tech",
     description: "",
-    //image: ,
     currentPosition: " ",
   },
   {
@@ -1390,7 +1381,6 @@ export const AlumniNames = [
     name: "Waqar Mansoor",
     degree: "M.Tech",
     description: "",
-    //image: ,
     currentPosition: " ",
   },
   {
@@ -1414,7 +1404,6 @@ export const AlumniNames = [
     name: "Hrushikesh Joshi",
     degree: "Dual Degree",
     description: "",
-    //image: ,
     currentPosition: " Associate Engineer at Caterpillar",
   },
   {
@@ -1422,7 +1411,6 @@ export const AlumniNames = [
     name: "Pranay Prabha Badavelu",
     degree: "B.Tech",
     description: " Mr. Pranay researched on Faraday Superwalkers - millimeter-sized liquid droplets that bounce and propel themselves at high speeds across a vibrating fluid bath.",
-    //image: ,
     currentPosition: "PhD at IISc Bangalore.",
   },
   {
@@ -1430,7 +1418,6 @@ export const AlumniNames = [
     name: "Varun Jagannath",
     degree: "B.Tech",
     description: "",
-    //image: ,
     currentPosition: "PhD at University of Michigan, Ann Arbor, USA.",
   },
   {
@@ -1438,7 +1425,6 @@ export const AlumniNames = [
     name: "Nilesh Samal",
     degree: "B.Tech",
     description: "Nilesh Samal worked on a novel compact design of synthetic jet actuator (Oscillating orifice synthetic jet) for enhanced thermal management applications in compact environments using experimental tools.",
-    //image: NileshSamal,
     currentPosition: "PhD at IISc Bangalore.",
   },
   {
@@ -1446,7 +1432,6 @@ export const AlumniNames = [
     name: "Dhruv Kuvar",
     degree: "B.Tech",
     description: "Dhruv evaluated the performance effects of modified Archimedes wind turbine blades through wind tunnel testing.",
-    //image: Dhruv,
     currentPosition: "Management Trainee  at BPCL.",
   },
   {
@@ -1454,7 +1439,6 @@ export const AlumniNames = [
     name: "Dr. Pradyumna Kumar Sahoo",
     degree: "Post Doctorate",
     description: "",
-    //image: ,
     currentPosition: "Post Doc. at Budapest University of Tecnology ad Econoomics, Budapest, Hungary",
   },
   {
@@ -1462,7 +1446,6 @@ export const AlumniNames = [
     name: "Nandish Pai",
     degree: "B.Tech",
     description: "Nandish Pai simulated a sealed hybrid chip-cooling system combining paraffin wax with a dual-cavity synthetic jet. He found that the jet's vortices accelerate re-solidification by disrupting thermal stratification, peaking in heat transfer at an intermediate forcing frequency.",
-    //image: ,
     currentPosition: "PhD at IISc Bangalore.",
   },
 ];
