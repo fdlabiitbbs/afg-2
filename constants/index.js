@@ -1373,7 +1373,7 @@ export const AlumniNames = [
     id: 7,
     name: "Suvendu Shekhar Behera",
     degree: "M.Tech",
-    description: "",
+    description: "Mr. Suvendu focused on investigating a novel speaker-based flexible orifice synthetic jet to enhance jet dynamics and cooling performance while providing the same energy input. Using  Hotwire Anemometry and Infrared Thermography, he investigated flow-field and temperature distributions to understand the underlying fluid dynamics and heat transfer mechanisms.",
     currentPosition: " ",
   },
   {
@@ -1417,7 +1417,7 @@ export const AlumniNames = [
     id: 13,
     name: "Varun Jagannath",
     degree: "B.Tech",
-    description: "",
+    description: "Varun Jaganath worked on enhancing the amplitude of oscillations of Vortex Induced Vibrations (VIV) experimentally for passive energy harvesting through coupled mass secondary systems aiming at broadening the resonance regimes of classical VIV for broadband harvesting.",
     currentPosition: "PhD at University of Michigan, Ann Arbor, USA.",
   },
   {
@@ -1438,7 +1438,7 @@ export const AlumniNames = [
     id: 16,
     name: "Dr. Pradyumna Kumar Sahoo",
     degree: "Post Doctorate",
-    description: "",
+    description: "Dr. Pradyumna Kumar Sahoo worked on piezoelectric vibration energy harvesting. He experimentally investigated a harvester made of a cantilever bimorph beam integrated with a cylindrical container partially filled with water. The system was subjected to vertical base excitation to induce principal parametric resonance, while using fluid sloshing to enhance energy harvesting. The effects of excitation frequency and liquid depth on the voltage output were studied.",
     currentPosition: "Post Doc. at Budapest University of Tecnology ad Econoomics, Budapest, Hungary",
   },
   {
