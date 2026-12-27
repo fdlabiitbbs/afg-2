@@ -23,12 +23,12 @@ const page = () => {
       {/* ALL RESEARCH FACILITIES */}
       <div className="mx-auto max-w-7xl space-y-12 px-5 py-8 md:px-10">
         {ResearchFacilities.map((research, index) => (
-          <section key={research.id} className="group grid grid-cols-1 items-center gap-8 md:grid-cols-12 md:gap-12">
-            <div className={`overflow-hidden rounded-xl border border-slate-200 bg-slate-50 shadow-sm transition-shadow duration-300 group-hover:shadow-lg md:col-span-5 ${index % 2 !== 0 ? "md:order-2" : ""}`}>
+          <section key={research.id} className="grid grid-cols-1 items-center gap-8 md:grid-cols-12 md:gap-12">
+            <div className={`overflow-hidden rounded-xl border border-slate-200 bg-slate-50 shadow-sm md:col-span-5 ${index % 2 !== 0 ? "md:order-2" : ""}`}>
               <Image src={research.image} alt={research.title} width={1000} height={700} sizes="(max-width: 768px) 100vw, 42vw" className="h-auto max-h-[340px] w-full object-contain p-2" />
             </div>
             <div className={`md:col-span-7 ${index % 2 !== 0 ? "md:order-1" : ""}`}>
-              <h2 className="mb-4 text-2xl font-bold text-slate-900 transition-colors group-hover:text-cyan-700">{research.title}</h2>
+              <h2 className="mb-4 text-2xl font-bold text-slate-900">{research.title}</h2>
               <p className="text-justify text-base leading-8 text-slate-600">{research.content}</p>
             </div>
           </section>
