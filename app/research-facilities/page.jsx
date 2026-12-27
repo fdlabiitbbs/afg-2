@@ -25,7 +25,7 @@ const page = () => {
         {ResearchFacilities.map((research, index) => (
           <section key={research.id} className="group grid grid-cols-1 items-center gap-8 md:grid-cols-12 md:gap-12">
             <div className={`overflow-hidden rounded-xl border border-slate-200 bg-slate-50 shadow-sm transition-shadow duration-300 group-hover:shadow-lg md:col-span-5 ${index % 2 !== 0 ? "md:order-2" : ""}`}>
-              <Image src={research.image} alt={research.title} width={1000} height={700} sizes="(max-width: 768px) 100vw, 42vw" className="h-auto max-h-[340px] w-full object-contain p-2 transition-transform duration-500 group-hover:scale-[1.02]" />
+              <Image src={research.image} alt={research.title} width={1000} height={700} sizes="(max-width: 768px) 100vw, 42vw" className="h-auto max-h-[340px] w-full object-contain p-2" />
             </div>
             <div className={`md:col-span-7 ${index % 2 !== 0 ? "md:order-1" : ""}`}>
               <h2 className="mb-4 text-2xl font-bold text-slate-900 transition-colors group-hover:text-cyan-700">{research.title}</h2>

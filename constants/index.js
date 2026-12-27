@@ -37,7 +37,7 @@ export const ResearchFacilities = [
   {
     id: 1,
     title: "Subsonic Wind Tunnel",
-    content: "A state-of-the-art wind tunnel facility is available with a test section size of 1 m × 1m and 4 m in length with a turbulence level of less than 0.5%. The wind tunnel is equipped with a gust generator and a passive grid. An active free-stream turbulence generator facility is also available. The wind tunnel can cater up to a free stream velocity of 50 m/s. The wind tunnel is equipped with various instruments to measure unsteady forces and moments.",
+    content: "A state-of-the-art wind tunnel facility is available with a test section size of 1 m × 1m and 4 m in length with a turbulence level of less than 0.5%. The wind tunnel is equipped with a gust generator and a passive grid. An active free-stream turbulence generator facility is also available. The wind tunnel can cater up to a free stream velocity of 50 m/s. The wind tunnel is equipped with 6-component load cells, pressure scanners, 7-hole pitot probe, Schileren system and micro-manometer to measure various unsteady parameters.",
     image: WindTunnel,
   },
   {
@@ -147,7 +147,7 @@ export const innovations = [
     id: 3,
     title: "A system and method for focusing of jets",
     img: patent4,
-    patentNo: <>TEMP/E-1/38398/2023-KOL <b>(Granted)</b></>,
+    patentNo: <>TEMP/E-1/38398/2023-KOL</>,
     background: "Many engineering applications like, aerodynamics, electronics cooling, and process industries and combustion requires effective utilization of fluids. Such applications demand an active flow control technique to manipulate the flow field to achieve the desired effects like turbulence enhancement and vortices. Existing flow control devices have limited scope due to their ineffectiveness in manipulating the flow field to achieve these desired effects.",
     novelty: "The present invention introduces an innovative focusing technique to enhance the strength of synthetic jets (SJs) in the far-field. SJs often suffer from reduced vortex coherence, limiting their wide applicability. This issue also affects synthetic jet arrays (SJ arrays) composed of multiple adjacent actuators, where destructive interactions between opposite rotating vortices decrease coherence in the far field. The inventors propose focusing as a method to mitigate these destructive interactions in the near field, allowing vortices to evolve effectively, which results in achieving 50% enhancement in jet strength in the far field. Subsequently, constructive merging between vortices amplifies the jet strength in the far field. This novel focusing of SJs holds tremendous potential for enhancing electronic cooling, aerodynamics, and other applications.",
   },
