@@ -29,6 +29,7 @@ import JetimpHT from "../assets/JetimpHT.jpg";
 import BioInspired from "../assets/BioInspired.png";
 import BluffBodies from "../assets/BluffBodies.png";
 import Moving_Orifice_SJA from "../assets/Moving_Orifice_SJA.png";
+import JetImpRitu from "../assets/JetImpRitu.jpeg";
 
 import ParticleImageVeocimetrySetup from "../assets/ParticleImageVeocimetrySetup.jpg";
 import HotWireExptSetup from "../assets/HotWireExptSetup.jpg";
@@ -1509,6 +1510,10 @@ export const CorousalImages = [
   {
     id: 7,
     image: Moving_Orifice_SJA,
+  },
+  {
+    id: 8,
+    image: JetImpRitu,
   },
 ];
 
