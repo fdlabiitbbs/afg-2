@@ -5,6 +5,7 @@ import patent4 from "../assets/patent4.png";
 import patent5 from "../assets/patent5.jpg";
 import patent6 from "../assets/patent6.jpg";
 import patent7 from "../assets/patent7.jpg";
+import patent8 from "../assets/patent8.jpg";
 
 import BlankHumanTemp from "../assets/BlankHumanTemp.jpg";
 import SidharthaSankar from "../assets/SidharthaSankar.jpg";
@@ -27,11 +28,17 @@ import ResDiseaseTransmisssion from "../assets/ResDiseaseTransmisssion.png";
 import JetimpHT from "../assets/JetimpHT.jpg";
 import BioInspired from "../assets/BioInspired.png";
 import BluffBodies from "../assets/BluffBodies.png";
+import Moving_Orifice_SJA from "../assets/Moving_Orifice_SJA.png";
+
 import ParticleImageVeocimetrySetup from "../assets/ParticleImageVeocimetrySetup.jpg";
 import HotWireExptSetup from "../assets/HotWireExptSetup.jpg";
 import WindTunnel from "../assets/WindTunnel.jpg";
 import CAD_lab from "../assets/CAD_lab.jpg";
 import OtherHardwares from "../assets/OtherHardwares.jpg";
+import InfraredCamera from "../assets/InfraredCamera.jpeg";
+import PressureMeasurementSystem from "../assets/PressureMeasurementSystem.jpeg";
+import VibrationSetup from "../assets/VibrationSetup.png";
+
 
 export const ResearchFacilities = [
   {
@@ -56,11 +63,13 @@ export const ResearchFacilities = [
     id: 4,
     title: "Pressure Measurement System",
     content: "Our laboratory is equipped with various steady and unsteady pressure measurement systems to cater to various ranges of pressure measurement for subsonic and supersonic flows.",
+    image: PressureMeasurementSystem,
   },
   {
     id: 5,
     title: "Infrared Camera",
     content: "A high-resolution Infrared camera is available to acquire two-dimensional temperature field measurements.",
+    image: InfraredCamera,
   },
   {
     id: 6,
@@ -70,6 +79,12 @@ export const ResearchFacilities = [
   },
   {
     id: 7,
+    title: "Vibration Setup",
+    content: "The vibration facility is available for conducting experiments under controlled mechanical oscillations. Consisting of an electrodynamic shaker coupled to a power amplifier, capable of generating vibrations over a range of frequencies and acceleration amplitudes. The vibration system is equipped with piezoelectric accelerometers mounted on the vibrating platform to measure acceleration in real time. A data acquisition system is used to record acceleration signals and perform frequency-domain analysis (FFT) to characterize the applied vibrations. The setup also incorporates a feedback control system to maintain the desired vibration frequency and amplitude with high precision.",
+    image: VibrationSetup,
+  },
+  {
+    id: 8,
     title: "Other Hardware",
     content: "Various power amplifiers, analog filters, and Data acquisition systems are available for conducting customized experiments.",
     image: OtherHardwares,
@@ -183,6 +198,22 @@ export const innovations = [
     background: "Resilient Modulus (MR) of Unbound Granular Materials (UGMs) is a critical parameter in the Mechanistic-Empirical (M-E) pavement design procedure. In most countries empirical correlations are used to determine MR of unbound granular layers due to the complex, time- consuming and resource-intensive nature of Repeated Load Triaxial Tests (RLTT). Alternative set-ups such as Springbox, K-Mould and PUMA are available for determination of MR. But the confining pressure is not entirely user regulated in these set-ups as it is applied via spring or rubber. And none of the mentioned test set-ups consider the effect of subgrade stiffness on the MR of UGMs",
     novelty: "A simple and rational test set up has been developed for the determination of Resilient Modulus of Unbound Granular Materials (UGMs) that can simulate the elastic subgrade support during the test. Resilient Modulus Test of UGMs can be conducted without containing the specimen in rubber membranes at user regulated confining pressure. A single acting pneumatic cylinder provided at the bottom simulates the stiffness of the soil subgrade and can be varied depending on the type of soil. Specimen can be compacted and contained inside a split mould and confining stress can be applied through four pneumatic cylinders.",
   },
+  {
+    id: 8,
+    title: "A Moving Orifice-In-Diaphragm Based Synthetic Jet Actuator System for Flow Control and Thermal Management Applications.",
+    img: patent8,
+    patentNo: "202531083883 A",
+    background: "Effective thermal management in miniaturized and space-constrained systems remains a critical challenge, as increasing heat fluxes must be dissipated without adding volume, weight, or parasitic power consumption. Compact and efficient active cooling solutions are therefore essential to meet the thermal demands of next-generation electronic and electromechanical devices. To address the limitation of compact cooling device along with high heat flux removal capability, this study proposes and demonstrate a novel design of a synthetic jet actuator incorporating an orifice on the moving diaphragm itself and experimentally investigates its flow physics and thermal performance. The heat source can be integrated as a part of the jet cavity, which reduces overall system volume, thus addressing the growing demand for miniaturization in cooling technologies.",
+    novelty: "We proposed a novel design of synthetic jet actuator a moving orifice configuration i.e. orifice on the oscillating diaphragm itself which achieves 60% better electrical efficiency over conventional stationary orifice synthetic jet design. Miniaturization of overall cooling system is achieved by integrating heat source as part of jet cavity. It can also be used as bi-directional jet which can be simultaneously employed for cooling/ flow control during both suction and expulsion stroke. Additionally, it can be incorporated in airfoils for flow control applications as diaphragm is exposed to atmospheric pressure and jet is also synthesized from diaphragm itself.",
+  },
+  // {
+  //   id:9,
+  //   title:"",
+  //   img: patent9,
+  //   patentNo:"",
+  //   background: "The electronic components dissipate heat when operated, causing poor performance and failure. To manage this generated heat and dissipate it, heat sinks are used. Heat sink are broadly divided into two categories i.e., active and passive cooling. The present invention combines the Phase Change Material (passive) with synthetic jet (active) based heat sink to form hybrid heat sink.",
+  //   novelty: "The present invention integrates the Phase Change Material (PCM) and synthetic jet as a single component. A system and a method to place the PCM filled cavities inside the synthetic jet. A system and method to reduce the volume of the synthetic jet based heat sink. A system and method to enhance cooling performance of synthetic jet based heat sink by integrating PCM (passive) into synthetic jet (active cooling). A system and method to maintain a constant low temperature of synthetic jet based heat sink for a long duration. A system and method to achieve lower transient and steady-state temperatures for synthetic jet based heat sink.",
+  // },
 ];
 
 export const Conferences = [
@@ -1474,6 +1505,10 @@ export const CorousalImages = [
   {
     id: 6,
     image: JetimpHT,
+  },
+  {
+    id: 7,
+    image: Moving_Orifice_SJA,
   },
 ];
 
