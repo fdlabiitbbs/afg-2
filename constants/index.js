@@ -1301,6 +1301,7 @@ export const StudentNames = [
     degree: "Dual Degree",
     description: "Ashwin is investigating the symmetry-breaking instability and self-propulsion of bubbles under vertical vibrations, with a focus on resonant shape oscillation experiments.",
     image: AshwinRavikumar,
+    linkedin: "https://www.linkedin.com/in/ashwin-ravikumar-/",
   },
   {
     id: 7,
