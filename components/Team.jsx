@@ -99,7 +99,6 @@
 // };
 
 // export default Team;
-
 "use client";
 
 import { useState } from "react";
@@ -167,20 +166,21 @@ const Team = () => {
                 const isOpen = expandedPerson === key;
 
                 return (
-                  <div key={key} className={`rounded-lg border p-5 transition-all duration-300 ${isOpen ? "border-blue-300 bg-white" : "border-transparent bg-gray-100 hover:bg-gray-50"}`}>
+                  <div key={key} className={`relative rounded-lg border p-5 transition-all duration-300 ${isOpen ? "border-blue-300 bg-white" : "border-transparent bg-gray-100 hover:bg-gray-50"}`}>
+                    <div className="absolute top-5 right-5 flex items-center gap-2">
+                      <ScholarBadge url={person.scholar} />
+                      <LinkedInBadge url={person.linkedin} />
+                    </div>
+
                     <div className="flex flex-col sm:flex-row items-center gap-5">
                       {person.image && (
                         <Image src={person.image} alt={person.name} width={144} height={144} className="w-36 h-36 rounded-full object-cover shrink-0" />
                       )}
 
                       <div className="flex-1 min-w-0 w-full">
-                        <div className="flex flex-wrap items-center justify-between gap-2">
-                          <h3 className="text-2xl font-medium uppercase tracking-wide text-gray-900">{person.name}</h3>
-                          <div className="flex items-center gap-2">
-                            <ScholarBadge url={person.scholar} />
-                            <LinkedInBadge url={person.linkedin} />
-                          </div>
-                        </div>
+                        <h3 className="text-2xl font-medium uppercase tracking-wide text-gray-900 pr-20 break-words">
+                          {person.name}
+                        </h3>
 
                         <div className="flex flex-wrap items-center justify-between gap-3 mt-3">
                           <p className="text-lg text-blue-700">{person.degree}</p>

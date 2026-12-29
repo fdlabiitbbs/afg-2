@@ -1274,7 +1274,7 @@ export const StudentNames = [
     degree: "Ph.D",
     description: "Mr. Nitish is working on compact and efficient active flow control devices for thermal management and aerodynamics flow control.",
     image: NitishKumar,
-    linekdin: "https://www.linkedin.com/in/nitish-kumar-6b23b0170/",
+    linkedin: "https://www.linkedin.com/in/nitish-kumar-6b23b0170/",
   },
   {
     id: 3,
