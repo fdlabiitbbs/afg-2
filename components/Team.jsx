@@ -118,6 +118,15 @@ const getCategory = (degree = "") => {
   return null;
 };
 
+const ScholarBadge = ({ url }) =>
+  url && (
+    <a href={url} target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar" className="inline-flex items-center justify-center p-1.5 rounded-md bg-[#4285F4] text-white hover:bg-[#3367D6] transition-colors shrink-0">
+      <svg viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4">
+        <path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.838 3.94A8 8 0 0 1 12 9a8 8 0 0 1 7.162 4.44L24 9.5z" />
+      </svg>
+    </a>
+  );
+
 const LinkedInBadge = ({ url }) =>
   url && (
     <a href={url} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn" className="inline-flex items-center justify-center p-1.5 rounded-md bg-[#0A66C2] text-white hover:bg-[#004182] transition-colors shrink-0">
@@ -167,7 +176,10 @@ const Team = () => {
                       <div className="flex-1 min-w-0 w-full">
                         <div className="flex flex-wrap items-center justify-between gap-2">
                           <h3 className="text-2xl font-medium uppercase tracking-wide text-gray-900">{person.name}</h3>
-                          <LinkedInBadge url={person.linkedin} />
+                          <div className="flex items-center gap-2">
+                            <ScholarBadge url={person.scholar} />
+                            <LinkedInBadge url={person.linkedin} />
+                          </div>
                         </div>
 
                         <div className="flex flex-wrap items-center justify-between gap-3 mt-3">

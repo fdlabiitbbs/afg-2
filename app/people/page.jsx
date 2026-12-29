@@ -36,8 +36,8 @@ const page = () => (
             <p><span className="font-bold text-[#7a1c1c]">Phone:</span> +91 674-713-7146</p>
             <p><span className="font-bold text-[#7a1c1c]">Email:</span> venugopal@iitbbs.ac.in</p>
           </div>
-          <a href="https://scholar.google.co.in/citations?user=1N1daS8AAAAJ&hl=en" target="_blank" rel="noopener noreferrer" className="inline-block font-bold text-[#7a1c1c] underline underline-offset-4 hover:opacity-80">Google Scholar</a>
-          <a href="https://sms.iitbbs.ac.in/index.php/venugopal/" target="_blank" rel="noopener noreferrer" className="inline-block font-bold text-[#7a1c1c] underline underline-offset-4 hover:opacity-80">Faculty Profile</a>
+          <a href="https://scholar.google.co.in/citations?user=1N1daS8AAAAJ&hl=en" target="_blank" rel="noopener noreferrer" className="inline-block font-bold text-[#7a1c1c] underline underline-offset-4 hover:opacity-80">Google Scholar</a><br />
+          <a href="https://sms.iitbbs.ac.in/index.php/venugopal/" target="_blank" rel="noopener noreferrer" className="inline-block font-bold text-[#7a1c1c] underline underline-offset-4 hover:opacity-80">Faculty Profile</a><br />
           <a href="https://www.linkedin.com/in/venugopal-arumuru-b204b924/" target="_blank" rel="noopener noreferrer" className="inline-block font-bold text-[#7a1c1c] underline underline-offset-4 hover:opacity-80">LinkedIn</a>
           </div>
       </section>
