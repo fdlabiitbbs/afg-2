@@ -121,7 +121,12 @@ const getCategory = (degree = "") => {
 const ScholarBadge = ({ url }) =>
   url && (
     <a href={url} target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar" className="inline-flex items-center justify-center p-1.5 rounded-md bg-[#4285F4] text-white hover:bg-[#3367D6] transition-colors shrink-0">
-      <svg viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4"><path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.838 3.94A8 8 0 0 1 12 9a8 8 0 0 1 7.162 4.44L24 9.5z" /></svg>
+      <svg viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4">
+        <path d="M12 3L2 8.5l10 5.5 10-5.5L12 3z" />
+        <path d="M6 11.75v4.25c0 1.8 2.69 3.25 6 3.25s6-1.45 6-3.25v-4.25l-6 3.3-6-3.3z" />
+        <rect x="20.25" y="8.5" width="1.5" height="7" rx="0.75" />
+        <circle cx="21" cy="16" r="1.25" />
+      </svg>
     </a>
   );
 

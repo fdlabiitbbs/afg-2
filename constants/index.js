@@ -1267,6 +1267,7 @@ export const StudentNames = [
     description: "Mr. Sidharth is trying to understand dynamics of a pulsating coaxial jet with emphasis on impingement application. He is using Hotwire anemometer, Particle image velocimetry and Infrared thermography to obtain flow field and temperature information to understand the physics of this configuration.",
     image: SidharthaSankar,
     linkedin: "https://www.linkedin.com/in/sidhartha-samantaray-b530b418b/",
+    scholar: "https://scholar.google.com/citations?user=tvE3ZkMAAAAJ",
   },
   {
     id: 2,
@@ -1275,6 +1276,7 @@ export const StudentNames = [
     description: "Mr. Nitish is working on compact and efficient active flow control devices for thermal management and aerodynamics flow control.",
     image: NitishKumar,
     linkedin: "https://www.linkedin.com/in/nitish-kumar-6b23b0170/",
+    scholar: "https://scholar.google.com/citations?hl=en&user=IoDNaNQAAAAJ",
   },
   {
     id: 3,
@@ -1366,30 +1368,33 @@ export const StudentNames = [
 export const AlumniNames = [
   {
     id: 1,
-    name: "Samarendra Panda",
+    name: "Dr. Samarendra Panda",
     degree: "Ph.D.",
     description: "Dr. Samarendra Panda, completed his PhD in 2023 on novel coaxial synthetic jet. He developed a novel coaxial synthetic jet (CSJ) actuator having independent actuation facility is developed. The flow field is analysed in a quiescent environment numerically and experimentally with hot-wire anemometry. He has one patent application along with five international journals.",
     //image: SamarendraPanda,
     currentPosition: "Senior CFD Engineer at TCS-GM.",
     linkedin: "https://www.linkedin.com/in/dr-samarendra-panda-628154291/",
+    scholar: "https://scholar.google.com/citations?hl=en&user=KjkpLS0AAAAJ",
   },
     {
     id: 2,
-    name: "Jangyadatta Pasa",
+    name: "Dr. Jangyadatta Pasa",
     degree: "Ph.D.",
     description: "Mr. Jangyadatta Pasa copmleted his PhD in 2024 on “Investigations on Steering and Focusing of Jet from Synthetic Jet Array” He proposed and demonstrated a new focusing phenomenon with synthetic jet array and analyzed the flow field numerically. He also characterized the jet using hotwire anemometer and Infrared thermography.",
     //image: JangyadattaPasa,
     currentPosition: "Post Doc. at Harbin Institute of Technology, Shenzhen, China.",
     linkedin: "https://www.linkedin.com/in/dr-jangyadatta-pasa-11a86710a/",
+    scholar: "https://scholar.google.com/citations?hl=en&user=ayAgY34AAAAJ",
   },
   {
     id: 3,
-    name: "Rakesh Nandan",
+    name: "Dr. Rakesh Nandan",
     degree: "Ph.D.",
     description: "Mr. Rakesh is completed his PhD in 2026 on the design and development of hybrid heat sink by combining the active and passive cooling systems for thermal management of electronic devices. His research work is mainly focused on integrating Synthetic jet into the phase change material based heat sink to make it compact, effective and efficient.",
     //image: RakeshNandan,
     currentPosition: "Scientist at Aeronautical Development Agency.",
     linkedin: "https://www.linkedin.com/in/dr-rakesh-nandan-a531a11b7/",
+    scholar: "https://scholar.google.com/citations?hl=en&user=Zp59ROAAAAAJ",
   },
   {
     id: 4,
@@ -1399,6 +1404,7 @@ export const AlumniNames = [
     //image: ChandanSethi,
     currentPosition: "Senior Engineer at Larsen & Toubro",
     linkedin: "https://www.linkedin.com/in/chandan-sethi-86145a191/",
+    scholar: "https://scholar.google.com/citations?hl=en&user=He4voksAAAAJ",
   },
   {
     id: 5,
@@ -1481,6 +1487,7 @@ export const AlumniNames = [
     description: "Nilesh Samal worked on a novel compact design of synthetic jet actuator (Oscillating orifice synthetic jet) for enhanced thermal management applications in compact environments using experimental tools.",
     currentPosition: "PhD at IISc Bangalore.",
     linkedin: "https://www.linkedin.com/in/nilesh-samal-641214281/",
+    scholar: "https://scholar.google.com/citations?hl=en&user=6_LxYesAAAAJ",
   },
   {
     id: 15,
@@ -1497,6 +1504,7 @@ export const AlumniNames = [
     description: "Dr. Pradyumna Kumar Sahoo worked on piezoelectric vibration energy harvesting. He experimentally investigated a harvester made of a cantilever bimorph beam integrated with a cylindrical container partially filled with water. The system was subjected to vertical base excitation to induce principal parametric resonance, while using fluid sloshing to enhance energy harvesting. The effects of excitation frequency and liquid depth on the voltage output were studied.",
     currentPosition: "Post Doc. at Budapest University of Tecnology ad Econoomics, Budapest, Hungary",
     linkedin: "https://www.linkedin.com/in/pradyumna-kumar-sahoo-ph-d-275216146/",
+    scholar: "https://scholar.google.com/citations?hl=en&user=N3Nd62QAAAAJ",
   },
   {
     id: 17,
@@ -1505,6 +1513,7 @@ export const AlumniNames = [
     description: "Nandish Pai simulated a sealed hybrid chip-cooling system combining paraffin wax with a dual-cavity synthetic jet. He found that the jet's vortices accelerate re-solidification by disrupting thermal stratification, peaking in heat transfer at an intermediate forcing frequency.",
     currentPosition: "PhD at IISc Bangalore.",
     linkedin: "https://www.linkedin.com/in/nandishpai/",
+    scholar: "https://scholar.google.com/citations?hl=en&user=vVgDOk8AAAAJ",
   },
 ];
 
