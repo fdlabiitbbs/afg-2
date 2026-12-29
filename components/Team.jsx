@@ -175,7 +175,7 @@ const Team = () => {
                       )}
 
                       <div className="flex-1 min-w-0 w-full">
-                        <h3 className="text-2xl font-medium uppercase tracking-wide text-gray-900 pr-20 break-words">{person.name}</h3>
+                        <h3 className="text-2xl font-medium uppercase tracking-wide text-gray-900 break-words">{person.name}</h3>
                         <div className="flex flex-wrap items-center justify-between gap-3 mt-3">
                           <p className="text-lg text-blue-700">{person.degree}</p>
                           <button onClick={() => setExpandedPerson(isOpen ? null : key)} aria-expanded={isOpen} className="flex items-center gap-1.5 text-blue-700 font-medium hover:text-blue-900 transition-colors shrink-0">
