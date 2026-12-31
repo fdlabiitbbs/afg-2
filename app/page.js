@@ -3,12 +3,12 @@ import Image from "next/image";
 import Slider from "@/components/Slider";
 import News from "@/components/News";
 import MainPagePic from "../assets/MainPagePic.png"
-import { Journals, Conferences, innovations, consultancyProjects } from "@/constants";
+import { Journals, Conferences, innovations, consultancyProjects, sponsoredProjects} from "@/constants";
 
 const statistics = [{ number: Journals.length, label: "JOURNAL PUBLICATIONS" }, 
                     { number: Conferences.length, label: "CONFERENCE PUBLICATIONS" }, 
                     { number: innovations.length, label: "PATENTS" }, 
-                    { number: consultancyProjects.length, label: "INDUSTRIAL COLLABORATIONS" }];
+                    { number: consultancyProjects.length+sponsoredProjects.length, label: "INDUSTRIAL COLLABORATIONS" }];
 
 export default function Home() {
   return (
@@ -24,7 +24,7 @@ export default function Home() {
         {statistics.map((stat, index) => (
           <div key={index} className={`flex flex-col items-center justify-center text-center px-4 py-7 min-h-[130px] ${index !== statistics.length - 1 ? "border-r border-[#CBD5E1]" : ""}`}>
             <h2 className="text-3xl md:text-4xl font-bold text-[#0F766E] mb-2">{stat.number}+</h2>
-            <p className="text-[14px] md:text-[16px] font-semibold tracking-[2px] leading-tight max-w-[180px] text-[#475569]">{stat.label}</p>
+            <p className="text-[13px] md:text-[15px] font-semibold tracking-[2px] leading-tight max-w-[180px] text-[#475569]">{stat.label}</p>
           </div>
         ))}
       </div>
