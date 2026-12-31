@@ -6,6 +6,7 @@ import patent5 from "../assets/patent5.jpg";
 import patent6 from "../assets/patent6.jpg";
 import patent7 from "../assets/patent7.jpg";
 import patent8 from "../assets/patent8.jpg";
+import patent9 from "../assets/patent9.jpg";
 
 import BlankHumanTemp from "../assets/BlankHumanTemp.jpg";
 import SidharthaSankar from "../assets/SidharthaSankar.jpg";
@@ -207,14 +208,14 @@ export const innovations = [
     background: "Effective thermal management in miniaturized and space-constrained systems remains a critical challenge, as increasing heat fluxes must be dissipated without adding volume, weight, or parasitic power consumption. Compact and efficient active cooling solutions are therefore essential to meet the thermal demands of next-generation electronic and electromechanical devices. To address the limitation of compact cooling device along with high heat flux removal capability, this study proposes and demonstrate a novel design of a synthetic jet actuator incorporating an orifice on the moving diaphragm itself and experimentally investigates its flow physics and thermal performance. The heat source can be integrated as a part of the jet cavity, which reduces overall system volume, thus addressing the growing demand for miniaturization in cooling technologies.",
     novelty: "We proposed a novel design of synthetic jet actuator a moving orifice configuration i.e. orifice on the oscillating diaphragm itself which achieves 60% better electrical efficiency over conventional stationary orifice synthetic jet design. Miniaturization of overall cooling system is achieved by integrating heat source as part of jet cavity. It can also be used as bi-directional jet which can be simultaneously employed for cooling/ flow control during both suction and expulsion stroke. Additionally, it can be incorporated in airfoils for flow control applications as diaphragm is exposed to atmospheric pressure and jet is also synthesized from diaphragm itself.",
   },
-  // {
-  //   id:9,
-  //   title:"",
-  //   img: patent9,
-  //   patentNo:"",
-  //   background: "The electronic components dissipate heat when operated, causing poor performance and failure. To manage this generated heat and dissipate it, heat sinks are used. Heat sink are broadly divided into two categories i.e., active and passive cooling. The present invention combines the Phase Change Material (passive) with synthetic jet (active) based heat sink to form hybrid heat sink.",
-  //   novelty: "The present invention integrates the Phase Change Material (PCM) and synthetic jet as a single component. A system and a method to place the PCM filled cavities inside the synthetic jet. A system and method to reduce the volume of the synthetic jet based heat sink. A system and method to enhance cooling performance of synthetic jet based heat sink by integrating PCM (passive) into synthetic jet (active cooling). A system and method to maintain a constant low temperature of synthetic jet based heat sink for a long duration. A system and method to achieve lower transient and steady-state temperatures for synthetic jet based heat sink.",
-  // },
+  {
+    id:9,
+    title:"A system and method to integrate PCM into synthetic jet based heat sink",
+    img: patent9,
+    patentNo:"202331053864 (612258)",
+    background: "The electronic components dissipate heat when operated, causing poor performance and failure. To manage this generated heat and dissipate it, heat sinks are used. Heat sink are broadly divided into two categories i.e., active and passive cooling. The present invention combines the Phase Change Material (passive) with synthetic jet (active) based heat sink to form hybrid heat sink.",
+    novelty: "The present invention integrates the Phase Change Material (PCM) and synthetic jet as a single component. A system and a method to place the PCM filled cavities inside the synthetic jet. A system and method to reduce the volume of the synthetic jet based heat sink. A system and method to enhance cooling performance of synthetic jet based heat sink by integrating PCM (passive) into synthetic jet (active cooling). A system and method to maintain a constant low temperature of synthetic jet based heat sink for a long duration. A system and method to achieve lower transient and steady-state temperatures for synthetic jet based heat sink.",
+  },
 ];
 
 export const Conferences = [
@@ -1434,7 +1435,7 @@ export const AlumniNames = [
     id: 8,
     name: "Waqar Mansoor",
     degree: "M.Tech",
-    description: "",
+    description: "Mr. Waqar has worked on sweeping synthetic jet as a part of his Master's Thesis.",
     currentPosition: "",
     linkedin: "https://www.linkedin.com/in/waqar-mansoor-1ba58b378/",
   },
@@ -1479,6 +1480,7 @@ export const AlumniNames = [
     description: "Varun Jaganath worked on enhancing the amplitude of oscillations of Vortex Induced Vibrations (VIV) experimentally for passive energy harvesting through coupled mass secondary systems aiming at broadening the resonance regimes of classical VIV for broadband harvesting.",
     currentPosition: "PhD at University of Michigan, Ann Arbor, USA.",
     linkedin: "https://www.linkedin.com/in/varun-varma-jaganath-736576233/",
+    scholar: "https://scholar.google.com/citations?user=1V_be_4AAAAJ&hl=en",
   },
   {
     id: 14,
